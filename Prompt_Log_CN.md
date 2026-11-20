@@ -2108,3 +2108,24 @@ BWET 是 Breakwave 油轮运价 ETF，持有油轮**运费期货**，因此是�
 
 **文件创建**：55_Lennar_vs_Mitsui_Cycle_EN.md、56_Lennar_vs_Mitsui_Cycle_CN.md、lennar_cycle/run_lennar.py、lennar_cycle/data/*.csv
 **文件更新**：index.md、README.md、Prompt_Log_EN.md、Prompt_Log_CN.md
+
+---
+
+## Prompt 92：黄金 × 沃什美联储——我们在哪里？
+**日期**：2026年11月19日
+
+**用户请求**：金价跌得很快，现在在 3,600；重新复盘我们关于黄金的所有讨论，把美联储加息周期纳入进来，看看我们在哪里；有问题可以问。对我所提问题的回答：交付物 = 新的中英双语页面；决策 = 仅做周期定位；视角 2–5 年；本仓库的提交不加 Copilot 尾注。
+
+**发现**（`gold_fed/run_gold_fed.py`；FRED、yfinance、CFTC COT 2013–2026、WGC、datahub 1833 年起月度金价）：
+- 黄金 ~3,590 美元：较 1月29日 5,318 美元收盘高点（沃什提名前一天）−32.6%，较 9月3日报告 −21.0%。美联储：9月16日加息，10月28日按兵不动（10–2，两票主张加息），12 月加息约 95% 已被定价。10年期实际收益率 2.88%（2008年11月以来最高）；美元指数自高点 +7.9%。
+- 因子拟合（周度变化，Newey-West）：2006–21 年系数拟合 30% [24–35%]；2026 年系数 42% [13–71%]。2026 年实际收益率系数的差异不显著（p = 0.26）。其余部分无法识别。
+- 1971 年以来的紧缩上行（机械 zigzag）：5 段以 ≥ +5pp 实际利率结束的上行中黄金全部下跌（仅 1980–86 年）；低于该水平好坏参半。今天 +0.16/+1.31pp（9 月 CPI）。
+- 持仓：管理基金 +11.2 万手（第 63 百分位）；客观低点中 8 个有 4 个为净空（全部周数仅 7.6%），因此不是低点的必要条件。拉伸：2001 年以来此前只有 2 次跌破 200 日均线下方 −15%，结局相反。
+- 计分卡：9月3日矿企杠杆顺序得到验证（KGC、AEM、NEM 分别为金价跌幅的 2.27、1.24、1.13 倍）。招金跌破 9月18日的保守目标价。30/30/40：GLD 年初至今 −13.9%；8月4日之后 GLD 与 SPY 都下跌。
+- 🔴 发现自身错误：volcker_warsh 的 CPI 在删掉未发布的 2025年10月数据后按行计算 pct_change，导致各月与 13 个月前比较。2026年8月 CPI 更正为 3.35%/2.45%（原 3.71%/2.76%）；实际政策利率 +0.52/+1.43pp；缺口 5.5pp。已原位修正并加更正说明。
+- 2028 年底价格区间（主观）：≥5,318 为 25% / 3,600–5,318 为 35% / 2,500–3,600 为 30% / <2,500 为 10%。
+- gpt-6-astra：v1"不可发布"（7 项阻断：COT 窗口挑选、系数显著性、归因措辞、加息周期样本、矿企杠杆口径混用、紫金插值、卖方身份论断）→ 全部撤回或修正。确认轮：1 项阻断（§10.4 的证伪框架）+ 6 项应修 → 已修正。
+- Rule 3 已更新：本仓库不加 Co-authored-by / Copilot 尾注（用户指示）。
+
+**文件创建**：gold_fed/report_en.md、gold_fed/report_cn.md、gold_fed/run_gold_fed.py、gold_fed/data/*.csv、gold_fed/charts/*.png
+**文件更新**：volcker_warsh/run_volcker_warsh.py、volcker_warsh/report_en.md、volcker_warsh/report_cn.md、volcker_warsh/data/*.csv、volcker_warsh/charts/*.png、.github/copilot-instructions.md、index.md、README.md、Prompt_Log_EN.md、Prompt_Log_CN.md

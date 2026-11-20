@@ -15,11 +15,15 @@ title: Did the Latin American Debt Crisis End Volcker's High Rates? — And What
 > - **What actually ended it: disinflation had been delivered and paid for.** CPI fell from **14.8% (Mar-1980) to 6.6% at the pivot to 3.8% by Dec-1982**, bought with the deepest post-war recession (**unemployment 10.8%**). The Fed's own history says it plainly: *"By October 1982, inflation had fallen to 5 percent… The Fed allowed the federal funds rate to fall back to 9 percent."* **Goodfriend & King's definitive account of the disinflation does not mention Mexico once.**
 > - **What Mexico DID do:** it was an **accelerant and a lock-in**, not a trigger — and the Fed answered it with **liquidity tools, not rate cuts** (a $325m Fed swap inside a **$1.85bn BIS facility**, plus regulatory forbearance). **In private the FOMC admitted the fragility motive** — Vice Chairman Solomon, Aug 24, 1982: *"our putting monetary policy on the back burner because of our concern about fragility. And even though we are doing that, in a certain sense we are not."*
 > - **The modern control experiment confirms it: SVB failed Mar 10, 2023 — and the Fed HIKED 25bp on Mar 22 while launching the BTFP.** EFFR went **4.57% → 5.12% (+0.55pp) straight through the banking crisis.** A financial accident gets a liquidity tool, not a pivot.
-> - **So for Warsh, the debt-crisis channel is the WRONG tripwire.** The real preconditions are measurable, and **almost none are met**. At Volcker's pivot the **real policy rate was +6.0pp**; after the Sep-16-2026 hike Warsh's is **+0.2pp (headline) / +1.1pp (core)**. Unemployment was **9.8%** then, **4.1%** now. **Warsh is at the 1979 starting line, not the 1982 finish line — there is nothing yet to "un-do."**
-> - **The single most likely thing that slows Warsh is not a debt crisis — it's Hormuz reopening.** Today's inflation impulse *is* the war: Brent **~$104–108**, Hormuz throughput **~2 mb/d vs 18–20 normal**, headline CPI **3.7%** vs core **2.8%**. **The whole gap between headline and core is the oil shock.** Remove it and the case for further hikes largely dissolves — *without any recession or default.*
+> - **So for Warsh, the debt-crisis channel is the WRONG tripwire.** The real preconditions are measurable, and **almost none are met**. At Volcker's pivot the **real policy rate was +6.0pp**; after the Sep-16-2026 hike Warsh's is **+0.5pp (headline) / +1.4pp (core)** *(corrected 19 Nov 2026 — see 🔴 banner)*. Unemployment was **9.8%** then, **4.1%** now. **Warsh is at the 1979 starting line, not the 1982 finish line — there is nothing yet to "un-do."**
+> - **The single most likely thing that slows Warsh is not a debt crisis — it's Hormuz reopening.** Today's inflation impulse *is* the war: Brent **~$104–108**, Hormuz throughput **~2 mb/d vs 18–20 normal**, headline CPI **3.35%** vs core **2.45%**. **The whole gap between headline and core is the oil shock.** Remove it and the case for further hikes largely dissolves — *without any recession or default.*
 > - **⚠️ Cross-report link (matters for positioning):** that same event is the **VLCC super-spike**. [TD3C at ~$1.035M/day](../vlcc_cycles/report_en) and Brent at $107 are **one event, two trades.** A Hormuz normalisation that stops Warsh **also collapses the tanker rate.** Do not own "Fed pivot" and "tanker spike" as if they were independent bets — **they are the same bet, in opposite directions.**
 > - **The 1980 false dawn is the reason Warsh will be slow.** Volcker cut **−8.58pp in three months** (17.61% Apr-1980 → 9.03% Jul-1980) at a **−4.12pp real rate**, and was forced to **re-hike +9.87pp**. A chairman appointed explicitly for inflation credibility fears that precedent above all else.
 > - **Education/analysis, NOT investment advice.**
+
+---
+
+> **🔴 CORRECTION (19 Nov 2026) — CPI figures were wrong; the conclusion is unchanged.** The Oct-2025 CPI was never published (federal shutdown). `run_volcker_warsh.py` dropped that missing month and then took a row-based `pct_change(12)`, so **every month from Nov-2025 to Oct-2026 was compared with 13 months earlier, not 12.** Aug-2026 headline/core CPI was **3.35% / 2.45%**, not 3.71% / 2.76%. That is the "press figure" F1 had discarded — it was correct. Knock-on corrections, made in place below: real policy rate **+0.52pp / +1.43pp** (was +0.16 / +1.11); gap to Volcker's pivot condition **5.5pp** (was 5.9); headline−core gap **0.90pp** (was 0.95); and §10.2's "restrictive" level becomes **4.375–4.625%, ~2–3 more hikes** (was 4.75–5.00%, ~4). The script now uses date-aligned YoY and pins the observation dates of the 17-Sep snapshot (daily series to 15 Sep, monthly to 31 Aug 2026). Historical data vintages are not frozen, so later revisions can still move figures slightly. Found while writing the [gold × Fed review](../gold_fed/report_en).
 
 ---
 
@@ -31,7 +35,7 @@ Applies the repo's **Two-Step Research Protocol**: §2 is the Step-1 draft (core
 
 | # | Flag |
 |---|---|
-| **F1** | **CPI conflict.** FRED gives Aug-2026 headline CPI YoY **3.71% (SA) / 3.69% (NSA)** and core **2.76% / 2.75%**. A secondary press aggregator quoted **3.35% / 2.45%**. **I use FRED.** The discrepancy (~0.35pp) does **not** change any conclusion — the real policy rate is +0.2pp on FRED vs +0.5pp on the press figure, versus **+6.0pp** required in 1982. |
+| **F1** | **CPI conflict — 🔴 RESOLVED AGAINST ME (19 Nov 2026).** The draft used **3.71% / 2.76%** "from FRED" and discarded a press figure of **3.35% / 2.45%**. **The press figure was right.** My script dropped the never-published Oct-2025 print and then took a row-based 12-period change, so every month after Oct-2025 was compared with **13** months earlier. Correct Aug-2026 YoY: headline **3.35% (SA) / 3.40% (NSA)**, core **2.45% / 2.45%**. Real policy rate **+0.52pp / +1.43pp**, versus **+6.0pp** required in 1982 — the conclusion stands; the numbers below are corrected. |
 | **F2** | **Policy-rate convention.** FRED's monthly EFFR (3.63%, Aug-2026) **pre-dates** the Sep-16-2026 hike. For "today" I use the **target-range midpoint 3.875%**. Stated wherever used. |
 | **F3** | **Credit-spread history is truncated.** This environment's FRED mirror returns `BAMLH0A0HYM2` and `BAMLEMCBPIOAS` starting only **2023-09**. Percentiles are **within that ~3-year window**, not a full history. Levels are reliable; percentiles are not comparable to 1998/2008. |
 | **F4** | **Secondary-sourced dates.** Drysdale (May 17, 1982), Penn Square (Jul 5, 1982), Lombard-Wall (Aug 12, 1982), the Dow low (776.92, Aug 12, 1982), Baker Plan (Oct 8, 1985) and Brady Plan (Mar 10, 1989) rest on **secondary sources**; the *months* and consequences are FDIC/Fed-verified, the *exact days* are not. All discount-rate vote dates ARE primary (Board of Governors 1982 Annual Report). |
@@ -62,7 +66,7 @@ The method is deliberately **inverted** relative to how the question was asked. 
 
 ### Core conclusion
 
-**The Latin American debt crisis did not end Volcker's high-rate policy; disinflation did, and the debt crisis merely accelerated an easing already under way and then constrained the Fed from reversing it. By analogy, Warsh will not be slowed by an emerging-market or credit blow-up per se — he will be slowed when the inflation impulse itself fades, which today means primarily when the Hormuz oil shock passes, or when the labour market cracks. Warsh is at the 1979 starting line, not the 1982 finish line: his real policy rate is ~0%, so there is nothing yet to un-do.**
+**The Latin American debt crisis did not end Volcker's high-rate policy; disinflation did, and the debt crisis merely accelerated an easing already under way and then constrained the Fed from reversing it. By analogy, Warsh will not be slowed by an emerging-market or credit blow-up per se — he will be slowed when the inflation impulse itself fades, which today means primarily when the Hormuz oil shock passes, or when the labour market cracks. Warsh is at the 1979 starting line, not the 1982 finish line: his real policy rate is only +0.5pp headline / +1.4pp core *(corrected 19 Nov 2026 from "~0%")*, so there is nothing yet to un-do.**
 
 ### Supporting point 1
 
@@ -105,7 +109,7 @@ The method is deliberately **inverted** relative to how the question was asked. 
 - **"Mexico, August 12, 1982."** Verified: FDIC, *History of the Eighties*, Vol. I, ch. 5, p. 191 — Mexico's finance minister informed the Fed Chairman, the Treasury Secretary and the IMF MD that Mexico could not meet its **August 16** obligation on ~**$80bn** of debt. Federal Reserve History concurs. ✔
 - **Bank exposure figures are NOT interchangeable and the draft must not blur them.** Four different authoritative numbers exist: **176%** of capital (nine money-center banks, **Latin America**, Sachs 1988 via Federal Reserve History); **~290%** (same banks, **all LDC**); **147%** of capital and reserves (eight largest banks, **Mexico+Brazil+Venezuela+Argentina only**, FDIC/FFIEC Dec-1982); **217%** (LDC loans / capital+reserves, average money-center bank, year-end 1982, FDIC table 5.1a). **Any use must state the numerator.**
 - **Still unverified (F4/F5):** the exact days for Drysdale, Penn Square, Lombard-Wall, the Dow low, Baker and Brady. And **no memoir text was obtained** — the draft correctly quotes none.
-- **The 2026 CPI number is contested (F1)** and the draft must not present 3.7% as uncontested.
+- ~~**The 2026 CPI number is contested (F1)**~~ *(Resolved 19 Nov 2026: the conflict was my 13-month comparison bug; the press figure of 3.35% was correct. See the 🔴 banner.)*
 
 ### 2. Logical leaps / equivocation (concept substitution)
 
@@ -156,11 +160,11 @@ The method is deliberately **inverted** relative to how the question was asked. 
 |---|---|---|
 | **Russia-Ukraine ≈ 1st oil crisis (1973)** | **Partly.** Both are politically-driven supply disruptions with a re-routing outcome. But 1973 was a *deliberate embargo* against specific countries; 2022 was *sanctions-driven re-routing* in which barrels largely kept flowing to different buyers. **Global supply loss in 2022 was far smaller.** | Crude kept flowing to India/China; the tanker market lengthened ton-miles rather than losing cargo |
 | **US-Iran ≈ 2nd oil crisis (1979)** | **Closest of the three, and getting closer.** 1979 = lost Iranian production; 2026 = a **chokepoint blockade**. The IEA calls it *"the largest supply shock in the history of the oil market,"* with ~**3.5 mb/d** of losses since March and **Hormuz throughput ~2 mb/d vs 18–20 normal**. | Brent **~$104–108** (Sep 14-16, 2026) |
-| **Warsh ≈ Volcker moment (Oct 1979)** | **Rhetorically yes; substantively NOT YET.** Volcker changed the **operating regime** (nonborrowed-reserve targeting, surrendering rate control), which let the funds rate run to **22.36%**. Warsh has delivered **one 25bp hike to 3.75–4.00%** inside the existing framework — a **+0.2pp real rate**. | §8 |
+| **Warsh ≈ Volcker moment (Oct 1979)** | **Rhetorically yes; substantively NOT YET.** Volcker changed the **operating regime** (nonborrowed-reserve targeting, surrendering rate control), which let the funds rate run to **22.36%**. Warsh has delivered **one 25bp hike to 3.75–4.00%** inside the existing framework — a **+0.5pp real rate**. | §8 |
 
 **The audit's most important finding:** the first two mappings are about **supply shocks**, and they broadly hold. The third is about a **policy regime**, and it does not — yet. **That asymmetry is the answer to the question.** The oil-shock side of the analogy is real, which is why inflation is a live problem; the Volcker side is aspirational, which is why **the "what ends it" question is premature by construction.** You cannot ask what ends a Volcker regime that has not begun.
 
-**One critical disanalogy on inflation itself.** Volcker inherited **a decade of unanchored expectations** — CPI was already **11% in June 1979** *before* the second oil shock landed. Warsh inherits **core CPI of 2.76%**. The same barrel price produces far less second-round inflation when expectations are anchored. **Concretely: today's entire headline-core gap (3.71% − 2.76% = 0.95pp) is the energy shock.** That is why Warsh needs 4%, not 19%.
+**One critical disanalogy on inflation itself.** Volcker inherited **a decade of unanchored expectations** — CPI was already **11% in June 1979** *before* the second oil shock landed. Warsh inherits **core CPI of 2.45%**. The same barrel price produces far less second-round inflation when expectations are anchored. **Concretely: today's entire headline-core gap (3.35% − 2.45% = 0.90pp) is the energy shock.** That is why Warsh needs 4%, not 19%.
 ### §4.2 The dated sequence — the direct answer
 
 Every date below is sourced. **Bold = primary Fed document.**
@@ -374,14 +378,14 @@ At the **June 30–July 1, 1982** FOMC, Volcker briefed the Committee on Mexico 
 | Metric | **Volcker PEAK** (Jun-1981) | **Volcker PIVOT** (Jul-1982) | **TODAY** (post Sep-16-26 hike) |
 |---|---|---|---|
 | Nominal policy rate | **19.10%** | **12.59%** | **3.875%** (target mid) |
-| Headline CPI YoY | 9.70% | 6.56% | **3.71%** |
-| Core CPI YoY | 9.38% | 7.68% | **2.76%** |
-| **REAL policy rate (headline)** | **+9.40pp** | **+6.03pp** | **+0.16pp** |
-| **REAL policy rate (core)** | **+9.72pp** | **+4.91pp** | **+1.11pp** |
+| Headline CPI YoY | 9.70% | 6.56% | **3.35%** |
+| Core CPI YoY | 9.38% | 7.68% | **2.45%** |
+| **REAL policy rate (headline)** | **+9.40pp** | **+6.03pp** | **+0.52pp** |
+| **REAL policy rate (core)** | **+9.72pp** | **+4.91pp** | **+1.43pp** |
 | Unemployment | 7.5% | **9.8%** (peak 10.8% Nov-82) | **4.1%** |
 | 10-yr Treasury | 13.47% | 13.95% | 4.68% |
 
-**The gap to the 1982 pivot condition is 5.9pp of real policy rate.**
+**The gap to the 1982 pivot condition is 5.5pp of real policy rate.** *(Was 5.9pp before the 19-Nov CPI correction.)*
 
 > **This is the crux of the whole answer.** The question "what would make Warsh slow down?" presupposes he is going fast. **He is not.** After the hike, the policy rate barely exceeds inflation. **There is no restrictive stance to un-do.** Asking what ends the Warsh tightening today is like asking, in **November 1979**, what would end Volcker's — the answer then would have been "three more years, a 19% funds rate, and a 10.8% unemployment recession," and it would have been right.
 
@@ -416,8 +420,8 @@ Derived from the **actual** 1982 causes (§7.4), not from the debt-crisis myth.
 
 | # | Trigger | 1982 analogue | **Today** | Status |
 |---|---|---|---|---|
-| **T1** | **The inflation impulse fades** | Headline CPI 6.6%, down **8.0pp** from the 14.6% Mar-80 peak | Headline **3.71%**, core **2.76%** — **the entire 0.95pp gap is energy** | ⚠️ **PARTLY MET** |
-| **T2** | **The real policy rate is genuinely restrictive first** | **+6.0pp** headline / **+4.9pp** core | **+0.16pp** / **+1.11pp** | ❌ **NOT MET — the binding gap** |
+| **T1** | **The inflation impulse fades** | Headline CPI 6.6%, down **8.0pp** from the 14.6% Mar-80 peak | Headline **3.35%**, core **2.45%** — **the entire 0.90pp gap is energy** | ⚠️ **PARTLY MET** |
+| **T2** | **The real policy rate is genuinely restrictive first** | **+6.0pp** headline / **+4.9pp** core | **+0.52pp** / **+1.43pp** | ❌ **NOT MET — the binding gap** |
 | **T3** | **The labour market cracks** | Unemployment **9.8%**, +4.2pp from the 5.6% May-79 low; **Sahm +2.23** | **4.1%**, +0.7pp from the 3.4% Apr-23 low; **Sahm +0.30** | ❌ **NOT MET** |
 | **T4** | **A financial accident** | Drysdale, Penn Square, Mexico, Lombard-Wall | HY OAS **2.76%**, EM corp OAS **1.37%** (window low) | ❌ **NOT MET** — *and per §5.3 this yields a facility, not a cut* |
 | **T5** | **Technical/framework cover** | **$31bn** of all-savers certificates distorting M1 → target dropped Oct-9-82 | **None identified** | ❓ **UNKNOWN** |
@@ -425,11 +429,11 @@ Derived from the **actual** 1982 causes (§7.4), not from the debt-crisis myth.
 ### §10.2 The ranked answer
 
 **1. Hormuz reopens — BY FAR the most likely and the fastest (T1).**
-Today's inflation problem *is* the war. Brent **~$104–108**; Hormuz throughput **~2 mb/d vs 18–20 normal**; ~**3.5 mb/d** of losses since March (IEA). **Core is already 2.76%.** If transit normalises, headline converges down toward core within roughly two quarters and **the case for further hikes largely dissolves — with no recession and no default required.** This is the *only* path that stops Warsh **without economic damage**, which is exactly why it is the most likely.
+Today's inflation problem *is* the war. Brent **~$104–108**; Hormuz throughput **~2 mb/d vs 18–20 normal**; ~**3.5 mb/d** of losses since March (IEA). **Core is already 2.45%.** If transit normalises, headline converges down toward core within roughly two quarters and **the case for further hikes largely dissolves — with no recession and no default required.** This is the *only* path that stops Warsh **without economic damage**, which is exactly why it is the most likely.
 
 **2. The labour market cracks (T3).** The classic path, and the one that actually ended 1982. Watch the **Sahm rule (+0.30 today vs +0.50 trigger vs +2.23 in Jul-1982)**. Slower, and it requires real damage.
 
-**3. Warsh reaches a restrictive real rate and simply stops (T2).** Note the distinction: **"stops hiking" ≠ "cuts."** With core at 2.76%, a ~2pp real rate implies a nominal policy rate around **4.75–5.00%** — i.e. **roughly 4 more 25bp hikes**. Reaching it is *itself* a form of slowing.
+**3. Warsh reaches a restrictive real rate and simply stops (T2).** Note the distinction: **"stops hiking" ≠ "cuts."** With core at 2.45%, a ~2pp real rate implies a nominal policy rate around **4.375–4.625%** — i.e. **roughly 2–3 more 25bp hikes**. *(Was "4.75–5.00% / ~4 hikes" before the 19-Nov CPI correction.)* Reaching it is *itself* a form of slowing.
 
 **4. A financial accident (T4) — the user's hypothesis. Ranked LAST on rate impact, and it is not close.** Refuted twice (1982: refused a cut on Sep 13 and re-tightened +3.13pp; 2023: hiked 25bp eleven days after SVB). **Expect a facility, not a pivot.**
 

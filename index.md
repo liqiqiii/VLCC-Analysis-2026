@@ -10,6 +10,17 @@ title: VLCC Analysis Hub
 
 ## 📊 研究报告 | Research Reports
 
+### 🥇📉 Gold × the Warsh Fed — Where Are We? (November 19, 2026)
+
+A re-review of every gold call in this repo (portfolio, gold miners, Volcker→Warsh, Zijin followers) after gold fell to ~US$3,590, plus gold through every Fed tightening since 1971.
+
+**[📄 Report (EN) →](gold_fed/report_en)** | **[中文版 →](gold_fed/report_cn)** | **[data + code →](https://github.com/liqiqiii/VLCC-Analysis-2026/tree/master/gold_fed)**
+
+Key findings:
+- Gold is −32.6% from the US$5,318 close of 29 Jan (the day before Warsh's nomination), already deeper than 2008 (−29.7%). On the stable 2006–21 relationship, real yields and the dollar fit ~30% of the fall [95% CI 24–35%]; the rest is not identified
+- In every Fed tightening that ended at a real policy rate of +5pp or more, gold fell (5/5, all 1980–86). Below that the record is mixed. Today: +0.2 / +1.3pp, while the 10-year real yield (2.88%) is at its highest since Nov-2008
+- Corrections to our own work: the Volcker→Warsh CPI was 3.35%/2.45%, not 3.71%/2.76% (13-month comparison bug). The Sep-3 miner torque ordering was confirmed. gpt-6-astra withdrew 7 draft claims, including "every low since 2013 had funds net short" (true at only 4 of 8)
+
 ### 🏠 Lennar vs Mitsui Fudosan: Is Berkshire's Homebuilder at a Cycle Turning Point? (November 9, 2026)
 
 A comparison of Lennar's homebuilding cycles with the Mitsui Fudosan case, and where LEN stands now.
@@ -149,7 +160,7 @@ Backtests a sharp thesis: the tradeable pattern is not "companies Zijin buys out
 
 ### 🏛️📉 Volcker vs Warsh — Did the Latin Debt Crisis End the High-Rate Regime? (NEW — Sep 17, 2026)
 
-Tests a sharp analogy — *Russia-Ukraine ≈ 1st oil crisis, US-Iran ≈ 2nd oil crisis, Warsh's hike ≈ the 1979 Volcker moment* — and asks what actually ends a tightening regime. **Verdict: the Latin American debt crisis did NOT end Volcker's high rates.** The Board voted **cut #1 on Jul 19, 1982 and cut #2 on Jul 30 — 24 and 13 days BEFORE** Mexico's Aug 12 default call; fed funds had already fallen **−1.56pp in July**. Then, decisively: the Board **REFUSED a cut on Sep 13, 1982** at the height of the crisis, and the Fed **re-tightened +3.13pp** (8.51% Feb-83 → **11.64% Aug-84**) *while the crisis worsened* — at the **Brady Plan (Mar-1989) fed funds was 9.85%, HIGHER than the 1983 trough.** What ended it was **delivered disinflation** (CPI 14.8% → 3.8%) paid for with a **10.8% unemployment** recession; Mexico got **swap lines and forbearance, not rate cuts**. **Modern control: the Fed HIKED 25bp eleven days after SVB failed (Mar-2023), +0.55pp straight through the banking crisis.** So for today: at Volcker's pivot the **real policy rate was +6.0pp; Warsh's is +0.2pp** — he is at the **1979 starting line, not the 1982 finish line**, and the **1980 false dawn** (−8.58pp cut at a −4.12pp real rate, then a forced +9.87pp re-hike) is why he will stop **late**. **The most likely thing that slows him is Hormuz reopening, not a debt crisis** — and ⚠️ **that is the same event as the VLCC super-spike collapsing**, so "Fed pause" and "tanker boom" are *one bet, opposite sides*. Full Two-Step Protocol, primary Fed sources (1982 Annual Report, FOMC transcripts, Bulletins), reproducible FRED model + 3-panel chart. *Analysis, not investment advice.*
+Tests a sharp analogy — *Russia-Ukraine ≈ 1st oil crisis, US-Iran ≈ 2nd oil crisis, Warsh's hike ≈ the 1979 Volcker moment* — and asks what actually ends a tightening regime. **Verdict: the Latin American debt crisis did NOT end Volcker's high rates.** The Board voted **cut #1 on Jul 19, 1982 and cut #2 on Jul 30 — 24 and 13 days BEFORE** Mexico's Aug 12 default call; fed funds had already fallen **−1.56pp in July**. Then, decisively: the Board **REFUSED a cut on Sep 13, 1982** at the height of the crisis, and the Fed **re-tightened +3.13pp** (8.51% Feb-83 → **11.64% Aug-84**) *while the crisis worsened* — at the **Brady Plan (Mar-1989) fed funds was 9.85%, HIGHER than the 1983 trough.** What ended it was **delivered disinflation** (CPI 14.8% → 3.8%) paid for with a **10.8% unemployment** recession; Mexico got **swap lines and forbearance, not rate cuts**. **Modern control: the Fed HIKED 25bp eleven days after SVB failed (Mar-2023), +0.55pp straight through the banking crisis.** So for today: at Volcker's pivot the **real policy rate was +6.0pp; Warsh's is +0.5pp** *(🔴 corrected 19 Nov 2026 from +0.2pp: a CPI 13-month-comparison bug; conclusion unchanged)* — he is at the **1979 starting line, not the 1982 finish line**, and the **1980 false dawn** (−8.58pp cut at a −4.12pp real rate, then a forced +9.87pp re-hike) is why he will stop **late**. **The most likely thing that slows him is Hormuz reopening, not a debt crisis** — and ⚠️ **that is the same event as the VLCC super-spike collapsing**, so "Fed pause" and "tanker boom" are *one bet, opposite sides*. Full Two-Step Protocol, primary Fed sources (1982 Annual Report, FOMC transcripts, Bulletins), reproducible FRED model + 3-panel chart. *Analysis, not investment advice.*
 
 **[📄 Volcker vs Warsh (EN) →](volcker_warsh/report_en)** | **[沃尔克 vs 沃什（中文）→](volcker_warsh/report_cn)** | **[data + code →](https://github.com/liqiqiii/VLCC-Analysis-2026/tree/master/volcker_warsh)**
 

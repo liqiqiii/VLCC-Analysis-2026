@@ -1,0 +1,5 @@
+since,betas,gold_actual_logpct,d_real_bp,real_contrib,dxy_pct,dxy_contrib,d_breakeven_bp,be_contrib,factor_fitted,factor_share,factor_share_95ci,excluded_drift_logpct
+2026-01-29,2006-21 betas,-39.4,99,-4.0,7.9,-7.8,-19,0.1,-11.6,0.3,"[0.24, 0.35]",6.0
+2026-01-29,2026 betas,-39.4,99,-12.4,7.9,-5.9,-19,1.7,-16.6,0.42,"[0.13, 0.71]",0.8
+2026-09-03,2006-21 betas,-23.6,46,-1.9,4.9,-4.9,-19,0.1,-6.6,0.28,"[0.23, 0.34]",1.6
+2026-09-03,2026 betas,-23.6,46,-5.8,4.9,-3.7,-19,1.7,-7.8,0.33,"[0.03, 0.63]",0.2

@@ -2132,3 +2132,24 @@ No tanker-specific negative headline was found today, and freight futures were f
 
 **Files created**: 55_Lennar_vs_Mitsui_Cycle_EN.md, 56_Lennar_vs_Mitsui_Cycle_CN.md, lennar_cycle/run_lennar.py, lennar_cycle/data/*.csv
 **Files updated**: index.md, README.md, Prompt_Log_EN.md, Prompt_Log_CN.md
+
+---
+
+## Prompt 92: Gold × the Warsh Fed — where are we?
+**Date**: November 19, 2026
+
+**User request**: gold fell fast to ~3,600; re-review everything we discussed on gold, take in the Fed rate-hike cycle, and see where we are; ask questions if needed. Answers to my questions: deliverable = new bilingual page; decision = cycle position only; horizon 2–5 years; no Copilot trailer on commits in this repo.
+
+**Findings** (`gold_fed/run_gold_fed.py`; FRED, yfinance, CFTC COT 2013–2026, WGC, datahub monthly gold 1833–):
+- Gold ~US$3,590: −32.6% from the US$5,318 close on 29 Jan (the day before Warsh's nomination), −21.0% since the Sep-3 report. Fed: hiked 16 Sep, held 28 Oct (10–2, two dissents for a hike), a December hike ~95% priced. 10y real yield 2.88% (highest since Nov-2008); DXY +7.9% since the peak.
+- Factor fit (weekly changes, Newey-West): 2006–21 betas fit 30% [24–35%] of the fall; 2026 betas 42% [13–71%]. The 2026 real-yield beta is not significantly different (p = 0.26). The rest is not identified.
+- Tightening upswings since 1971 (mechanical zigzag): gold fell in all 5 ending at ≥ +5pp real (1980–86 only); mixed below. Today +0.16/+1.31pp (Sep CPI).
+- Positioning: managed money +112k (63rd pct); net short at 4 of 8 objective lows (vs 7.6% of weeks), so not necessary for a low. Stretch: only 2 prior sub-200-day (−15%) episodes since 2001, with opposite outcomes.
+- Scorecard: Sep-3 miner torque ordering confirmed (KGC 2.27×, AEM 1.24×, NEM 1.13× of gold). Zhaojin breached its Sep-18 Conservative target. 30/30/40: GLD −13.9% YTD; both GLD and SPY fell after Aug-4.
+- 🔴 Own error found: volcker_warsh CPI used a row-based pct_change after dropping the unpublished Oct-2025 print, so months compared with 13 months earlier. Aug-2026 CPI corrected to 3.35%/2.45% (was 3.71%/2.76%); real policy rate +0.52/+1.43pp; gap 5.5pp. Fixed in place with a banner.
+- End-2028 buckets (subjective): ≥5,318 25% / 3,600–5,318 35% / 2,500–3,600 30% / <2,500 10%.
+- gpt-6-astra: v1 "not safe to publish" (7 blocking: COT window cherry-pick, beta significance, attribution wording, hiking-cycle universe, miner torque mix-up, Zijin interpolation, seller-identity claims) → all withdrawn or fixed. Confirmation round: 1 blocking (§10.4 falsification framing) + 6 should-fix → fixed.
+- Rule 3 updated: no Co-authored-by / Copilot trailers in this repo (user instruction).
+
+**Files created**: gold_fed/report_en.md, gold_fed/report_cn.md, gold_fed/run_gold_fed.py, gold_fed/data/*.csv, gold_fed/charts/*.png
+**Files updated**: volcker_warsh/run_volcker_warsh.py, volcker_warsh/report_en.md, volcker_warsh/report_cn.md, volcker_warsh/data/*.csv, volcker_warsh/charts/*.png, .github/copilot-instructions.md, index.md, README.md, Prompt_Log_EN.md, Prompt_Log_CN.md

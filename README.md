@@ -6,6 +6,10 @@ Multi-model AI-powered deep dive into the VLCC (Very Large Crude Carrier) super 
 
 ## Reports
 
+### Gold × the Warsh Fed — Where Are We? (November 19, 2026)
+- **[Gold × Fed EN](gold_fed/report_en.md) | [黄金 × 美联储 CN](gold_fed/report_cn.md)**: code and data in [`gold_fed/`](gold_fed/)
+- −32.6% from the Jan-2026 peak; rates and the dollar fit ~30%; gold fell in all 5 tightenings ending at a real rate of +5pp or more. Corrects the Volcker→Warsh CPI (3.35%/2.45%)
+
 ### Lennar vs Mitsui — Homebuilder Cycle Position (November 9, 2026)
 - **[Lennar vs Mitsui EN](55_Lennar_vs_Mitsui_Cycle_EN.md) | [Lennar对比三井 CN](56_Lennar_vs_Mitsui_Cycle_CN.md)** — code and data in [`lennar_cycle/`](lennar_cycle/)
 - Oct-2026 low at 0.84x point-in-time book (past lows 0.88–0.90x); now ~1.0x. Supply adjusting, demand weak; operating trough not confirmed

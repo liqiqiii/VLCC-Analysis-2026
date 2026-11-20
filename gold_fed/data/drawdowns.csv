@@ -1,0 +1,9 @@
+basis,peak,peak_px,trough,depth_pct,months_to_trough,months_to_recover
+monthly avg,1973-06,120.0,1973-11,-20.8,5,7
+monthly avg,1974-12,184.0,1976-08,-40.2,20,39
+monthly avg,1980-01,675.0,1999-07,-62.1,234,not by 1999
+daily close,2006-05-11,719.8,2006-10-04,-21.9,5,16
+daily close,2008-03-18,1003.2,2008-11-13,-29.7,8,18
+daily close,2011-08-22,1888.7,2015-12-17,-44.4,52,107
+daily close,2020-08-06,2069.4,2022-11-03,-21.2,27,40
+daily close,2026-01-29,5318.4,2026-11-19,-32.6,10,ongoing

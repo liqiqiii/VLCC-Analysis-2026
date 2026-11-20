@@ -50,13 +50,28 @@ os.makedirs(CHARTS, exist_ok=True)
 
 FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={}"
 
+# Pin the report's snapshot (published 17 Sep 2026) so re-runs reproduce it.
+AS_OF_DAILY = "2026-09-15"   # last daily prints used in the published report
+AS_OF_MONTHLY = "2026-08-31"   # Aug-2026 was the latest CPI/UNRATE print on 17 Sep
+DAILY_IDS = {"DFF", "BAMLH0A0HYM2", "BAMLEMCBPIOAS"}
+
 
 def fred(series_id):
     df = pd.read_csv(FRED.format(series_id))
     df.columns = ["date", series_id]
     df["date"] = pd.to_datetime(df["date"])
     df[series_id] = pd.to_numeric(df[series_id], errors="coerce")
-    return df.set_index("date")[series_id].dropna()
+    s = df.set_index("date")[series_id]
+    s = s.loc[:AS_OF_DAILY if series_id in DAILY_IDS else AS_OF_MONTHLY]
+    return s.dropna()
+
+
+def yoy(s):
+    # Date-aligned 12-month change. Oct-2025 CPI was never published (federal
+    # shutdown); a row-based pct_change(12) on the gap-dropped series silently
+    # compared every later month with 13 months earlier (fixed 19 Nov 2026).
+    m = s.asfreq("MS")
+    return (m / m.shift(12) - 1) * 100
 
 
 print("=" * 78)
@@ -75,8 +90,8 @@ for sid in ["DFF", "FEDFUNDS", "INTDSRUSM193N", "CPIAUCSL", "CPILFESL",
         print(f"  {sid:<16} FAILED: {exc}")
 
 # ---------------------------------------------------------------- monthly panel
-cpi_yoy = series["CPIAUCSL"].pct_change(12) * 100
-core_yoy = series["CPILFESL"].pct_change(12) * 100
+cpi_yoy = yoy(series["CPIAUCSL"])
+core_yoy = yoy(series["CPILFESL"])
 
 panel = pd.DataFrame({
     "effr": series["FEDFUNDS"],
@@ -92,12 +107,12 @@ panel.to_csv(os.path.join(DATA, "macro_panel_monthly.csv"))
 
 # Rule 4 cross-check: seasonally-adjusted vs NOT-seasonally-adjusted CPI.
 # The headline YoY number quoted in the press is built from the NSA index.
-cpi_nsa_yoy = series["CPIAUCNS"].pct_change(12) * 100
-core_nsa_yoy = series["CPILFENS"].pct_change(12) * 100
+cpi_nsa_yoy = yoy(series["CPIAUCNS"])
+core_nsa_yoy = yoy(series["CPILFENS"])
 print(f"\n  Rule 4 CPI cross-check (latest, {cpi_nsa_yoy.index[-1]:%b-%Y}): "
       f"headline SA {cpi_yoy.iloc[-1]:.2f}% vs NSA {cpi_nsa_yoy.iloc[-1]:.2f}%; "
       f"core SA {core_yoy.iloc[-1]:.2f}% vs NSA {core_nsa_yoy.iloc[-1]:.2f}%")
-print("  (Both agree to ~0.02pp, so the real-rate conclusion is insensitive to "
+print("  (SA and NSA differ by <0.05pp, so the real-rate conclusion is insensitive to "
       "the choice.)")
 
 # ================================================================ SECTION 1

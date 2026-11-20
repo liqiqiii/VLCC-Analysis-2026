@@ -85,7 +85,7 @@ After every conversation turn that introduces new analysis, corrections, or data
 After any file change, stage → commit → push. Don't leave local-only changes.
 - Commit messages should summarize what changed and why.
 - Use meaningful commit messages, not "update files."
-- Include `Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>` trailer.
+- **Do NOT add `Co-authored-by: Copilot` or `Copilot-Session` trailers** (user instruction, 19 Nov 2026 — supersedes the earlier requirement).
 
 ### Rule 4: Cross-Check All Data
 Before publishing any number:
