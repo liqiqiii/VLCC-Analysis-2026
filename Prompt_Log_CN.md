@@ -2129,3 +2129,17 @@ BWET 是 Breakwave 油轮运价 ETF，持有油轮**运费期货**，因此是�
 
 **文件创建**：gold_fed/report_en.md、gold_fed/report_cn.md、gold_fed/run_gold_fed.py、gold_fed/data/*.csv、gold_fed/charts/*.png
 **文件更新**：volcker_warsh/run_volcker_warsh.py、volcker_warsh/report_en.md、volcker_warsh/report_cn.md、volcker_warsh/data/*.csv、volcker_warsh/charts/*.png、.github/copilot-instructions.md、index.md、README.md、Prompt_Log_EN.md、Prompt_Log_CN.md
+
+---
+
+## Prompt 93：莱纳 FY26 Q4——每股重新赚到 4 美元，需要什么条件？
+
+**日期**：2026-12-16 · **问题**：用 VLCC 仓库的方法研究刚发布财报的 Lennar，单独增加一个 session。
+
+**发现与决策**（#57/#58，财报后、电话会前）：
+- 保留 #55/#56 当时的判断。订单除以期末社区数同比 −23.4%；售房毛利减销管费用比原指引中点估算少约 433m，减值前仍少约 270m。
+- 交付 70k、均价 355k、销管费用率 10.5% 时，EPS 达到 4 美元要求毛利率 17.09%。Q1 指引毛利率与费用率均为 11%，不等于集团盈亏平衡。
+- 按 8 月季报封面股数修正 10 月低点市净率至约 0.81 倍。11 月保证金及收购前成本约占归母权益 34%，不是预计损失。全年现金流未知。
+- 观察。12/24 个月条件估值：熊市 47/50、基准 67/81、牛市 92/118。基准价格升幅约 94% 来自估值倍数提升。对抗评审纠正了 12.2% 敏感性行：净利润 39m，税前 52m。
+
+**文件**：57_Lennar_FY26_Q4_EN.md、58_Lennar_FY26_Q4_CN.md、lennar_q4_2026/、README.md、index.md、双语日志。

@@ -10,6 +10,14 @@ title: VLCC Analysis Hub
 
 ## 📊 研究报告 | Research Reports
 
+### Lennar FY26 Q4 — What would it take to earn $4 again? (December 16, 2026)
+
+**[Session 93 EN →](57_Lennar_FY26_Q4_EN) | [莱纳财报复盘 →](58_Lennar_FY26_Q4_CN)**
+
+September guidance vs actuals, regional order pace, land-option exposure and a two-year earnings model. At the modeled 10.5% SG&A rate, $4 EPS needs a 17.09% home gross margin. The Q1 guide is 11%.
+
+上篇的熊市假设还成立吗？本季即使剔除减值，毛利率也只有 14.4%。按新模型，全年达到这个水平也只够每股赚 1.89 美元。
+
 ### 🥇📉 Gold × the Warsh Fed — Where Are We? (November 19, 2026)
 
 A re-review of every gold call in this repo (portfolio, gold miners, Volcker→Warsh, Zijin followers) after gold fell to ~US$3,590, plus gold through every Fed tightening since 1971.

@@ -6,6 +6,10 @@ Multi-model AI-powered deep dive into the VLCC (Very Large Crude Carrier) super 
 
 ## Reports
 
+### Lennar FY26 Q4 — What would it take to earn $4 again? (December 16, 2026)
+- **[Session 93 EN](57_Lennar_FY26_Q4_EN.md) | [莱纳财报复盘 CN](58_Lennar_FY26_Q4_CN.md)** · [Model and data](lennar_q4_2026/)
+- Orders per ending community fell 23%. At 70k deliveries and the modeled cost base, $4 EPS needs a 6.59-point spread between home gross margin and SG&A.
+
 ### Gold × the Warsh Fed — Where Are We? (November 19, 2026)
 - **[Gold × Fed EN](gold_fed/report_en.md) | [黄金 × 美联储 CN](gold_fed/report_cn.md)**: code and data in [`gold_fed/`](gold_fed/)
 - −32.6% from the Jan-2026 peak; rates and the dollar fit ~30%; gold fell in all 5 tightenings ending at a real rate of +5pp or more. Corrects the Volcker→Warsh CPI (3.35%/2.45%)

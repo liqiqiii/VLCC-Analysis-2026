@@ -2153,3 +2153,17 @@ No tanker-specific negative headline was found today, and freight futures were f
 
 **Files created**: gold_fed/report_en.md, gold_fed/report_cn.md, gold_fed/run_gold_fed.py, gold_fed/data/*.csv, gold_fed/charts/*.png
 **Files updated**: volcker_warsh/run_volcker_warsh.py, volcker_warsh/report_en.md, volcker_warsh/report_cn.md, volcker_warsh/data/*.csv, volcker_warsh/charts/*.png, .github/copilot-instructions.md, index.md, README.md, Prompt_Log_EN.md, Prompt_Log_CN.md
+
+---
+
+## Prompt 93: Lennar FY26 Q4 — what would it take to earn $4 again?
+
+**Date**: 2026-12-16 · **Request**: Research Lennar's new earnings using the VLCC method and add a separate session.
+
+**Findings and decisions** (#57/#58, after the release and before the call):
+- Preserve #55/#56 as a dated thesis. Orders per ending community −23.4% YoY; ~270m of a ~433m miss vs the midpoint estimate of home gross profit less SG&A remains before impairment.
+- At 70k deliveries, 355k ASP and 10.5% SG&A, $4 EPS requires 17.09% GM. Q1 guide: 11% GM and 11% SG&A, not a group break-even guide.
+- Correct October P/B to ~0.81× using the August cover share count. November deposits and pre-acquisition costs are ~34% of equity, not an expected loss. FY26 cash flow still unknown.
+- Watch. Conditional 12/24m bear 47/50, base 67/81, bull 92/118. ~94% of the base price increase comes from re-rating. Adversarial review corrected the 12.2% sensitivity to 39m net vs 52m pretax.
+
+**Files**: 57_Lennar_FY26_Q4_EN.md, 58_Lennar_FY26_Q4_CN.md, lennar_q4_2026/, README.md, index.md, both prompt logs.
