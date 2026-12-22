@@ -10,6 +10,17 @@ title: VLCC Analysis Hub
 
 ## 📊 研究报告 | Research Reports
 
+### 🧭 Which Industries Work in Rate Hikes, in Crises, and in Both? (December 22, 2026)
+
+70 years of US industry returns (Ken French, 1955–2026) across 15 Fed tightening cycles, 10 recessions and 8 bear markets: which sectors beat the market in each, and where they overlap.
+
+**[📄 Report (EN) →](rate_hike_sectors/report_en)** | **[中文版 →](rate_hike_sectors/report_cn)** | **[data + code →](https://github.com/liqiqiii/VLCC-Analysis-2026/tree/master/rate_hike_sectors)**
+
+Key findings:
+- No robust overlap. Healthcare/pharma come closest (10/15 tightening cycles, 8/10 recessions, 6/8 bears) but fail after beta adjustment and after removing shared months. Since 1983, healthcare won only 3/8 tightening cycles
+- Most consistent: staples/retail/food beat the market in 9/10 recessions. Energy won 10/15 tightening cycles but only 3/10 recessions (0/4 since 1983). Banks won only 4/15 tightening cycles
+- In bear markets, the 9 broad industries tested beat T-bills in only 0–1 of 8. 21/610 tests are nominally significant vs ~12 by chance; 0 survive Benjamini-Hochberg. gpt-6-astra (2 rounds) withdrew the healthcare-overlap, tanker and homebuilder inferences
+
 ### 🥇📉 Gold × the Warsh Fed — Where Are We? (November 19, 2026)
 
 A re-review of every gold call in this repo (portfolio, gold miners, Volcker→Warsh, Zijin followers) after gold fell to ~US$3,590, plus gold through every Fed tightening since 1971.

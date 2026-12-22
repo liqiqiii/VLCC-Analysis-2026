@@ -2147,3 +2147,22 @@ BWET 是 Breakwave 油轮运价 ETF，持有油轮**运费期货**，因此是�
 
 **文件创建**：gold_fed/run_review_2026_12.py、gold_fed/data/review_2026_12_*.csv、gold_fed/charts/review_2026_12_analogs.png
 **文件更新**：gold_fed/report_en.md、gold_fed/report_cn.md、index.md、Prompt_Log_EN.md、Prompt_Log_CN.md
+
+---
+
+## Prompt 95：加息、危机与两者重叠——哪些行业表现更好？
+**日期**：2026年12月22日
+
+**用户请求**：在这种加息的场景下有没有潜在的领域？查历史：哪些在经济危机中表现好，哪些在加息场景中表现好，两者的重叠是什么？
+
+**发现**（`rate_hike_sectors/run_regimes.py`；Ken French 12/49 行业 1955–2026、FRED、SPDR ETF）：
+- 体制：15 轮人工划定的紧缩周期（+ 机械规则）、7 轮高通胀紧缩（CPI ≥ 4%）、10 次 NBER 衰退、8 次熊市（≥ 20%，月度 CRSP）。
+- 不存在稳健重叠。医疗：紧缩 10/15、机械 10/14、衰退 8/10、熊市 6/8（唯一原始全通过；制药同样），但贝塔调整后熊市 5/8，剔除危机月份后紧缩 8/15，1983 年后紧缩仅 3/8。
+- 一致的发现：必需消费/零售衰退 9/10（贝塔调整后同样）；食品贝塔调整后 10/10。能源紧缩 10/15、高通胀 5/7（中位数 +14.4pp），但衰退 3/10（1983 年以来 0/4）；反例 1980–81 −15.1pp。公用事业熊市优势在贝塔调整后消失（7/8 → 3/8）。金矿股机械紧缩 2/12 vs 衰退 6/8。银行紧缩 4/15。
+- 对比国库券：所测 9 个大类行业在 8 次熊市中只跑赢现金 0–1 次。
+- 显著性：名义 21/610 vs 预期约 12.3；Benjamini-Hochberg 存活 0。仅为探索性。
+- 2026 年实况（9月16日 → 12月21日）：医疗 +9.4pp、必需消费 +8.9pp、公用事业 +7.7pp；但可选消费 +9.6pp、房地产 +6.9pp（与历史相反）；科技 −5.7pp，GDX −14.3pp。
+- gpt-6-astra 第一轮"不可发布"（5 项阻断：周期日期，包括 1987年1月实为宽松月；显著性计数；医疗经贝塔调整后的重叠；共享月份；French "Ships" ≠ 油轮 / "RlEst" ≠ 房屋建筑商）→ 已重建。第二轮：公用事业/现金措辞过度，且排除 1987 的理由缺乏依据；DFEDTAR 显示 1987 年有 5 次以上加息，因此作为第 15 轮纳入（医疗 10/14 → 10/15，p 0.151）。
+
+**文件创建**：rate_hike_sectors/report_en.md、rate_hike_sectors/report_cn.md、rate_hike_sectors/run_regimes.py、rate_hike_sectors/data/*.csv、rate_hike_sectors/charts/hike_vs_crisis_scatter.png
+**文件更新**：index.md、README.md、Prompt_Log_EN.md、Prompt_Log_CN.md

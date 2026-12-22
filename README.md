@@ -6,6 +6,10 @@ Multi-model AI-powered deep dive into the VLCC (Very Large Crude Carrier) super 
 
 ## Reports
 
+### Rate Hikes vs Crises — Which Industries Work, and Where They Overlap (December 22, 2026)
+- **[Rate-hike sectors EN](rate_hike_sectors/report_en.md) | [加息与危机行业 CN](rate_hike_sectors/report_cn.md)**: code and data in [`rate_hike_sectors/`](rate_hike_sectors/)
+- No robust overlap; healthcare/pharma are the fragile best candidates; staples win recessions 9/10; energy wins tightening cycles but loses recessions; nothing beats T-bills in bear markets
+
 ### Gold × the Warsh Fed — Where Are We? (November 19, 2026)
 - **[Gold × Fed EN](gold_fed/report_en.md) | [黄金 × 美联储 CN](gold_fed/report_cn.md)**: code and data in [`gold_fed/`](gold_fed/)
 - −32.6% from the Jan-2026 peak; rates and the dollar fit ~30%; gold fell in all 5 tightenings ending at a real rate of +5pp or more. Corrects the Volcker→Warsh CPI (3.35%/2.45%)

@@ -2171,3 +2171,22 @@ No tanker-specific negative headline was found today, and freight futures were f
 
 **Files created**: gold_fed/run_review_2026_12.py, gold_fed/data/review_2026_12_*.csv, gold_fed/charts/review_2026_12_analogs.png
 **Files updated**: gold_fed/report_en.md, gold_fed/report_cn.md, index.md, Prompt_Log_EN.md, Prompt_Log_CN.md
+
+---
+
+## Prompt 95: Which industries work in rate hikes, in crises, and in both?
+**Date**: December 22, 2026
+
+**User request**: any potential domains in this interest-rate-increase scene? Check the history: what works well in economic crises and in rate-hike scenes, and what's the overlap?
+
+**Findings** (`rate_hike_sectors/run_regimes.py`; Ken French 12/49 industries 1955–2026, FRED, SPDR ETFs):
+- Regimes: 15 hand-dated tightening cycles (+ a mechanical rule), 7 high-inflation cycles (CPI ≥ 4%), 10 NBER recessions, 8 bear markets (≥ 20%, monthly CRSP).
+- No robust overlap. Healthcare: 10/15 tightening, 10/14 mechanical, 8/10 recessions, 6/8 bears (the only full raw pass; pharma likewise), but beta-adjusted bears 5/8, tightening with crisis months removed 8/15, and post-1983 tightening only 3/8.
+- Consistent: staples/retail 9/10 recessions (also beta-adjusted); food 10/10 beta-adjusted. Energy 10/15 tightening and 5/7 high-inflation (median +14.4pp), but 3/10 recessions (0/4 since 1983); counterexample 1980–81 −15.1pp. Utilities' bear advantage disappears after beta (7/8 → 3/8). Gold miners 2/12 mechanical tightening vs 6/8 recessions. Banks 4/15 tightening.
+- vs T-bills: the 9 broad industries tested beat cash in only 0–1 of 8 bear markets.
+- Significance: 21/610 nominal vs ~12.3 expected; 0 Benjamini-Hochberg survivors. Exploratory.
+- Live 2026 (16 Sep → 21 Dec): health +9.4pp, staples +8.9pp, utilities +7.7pp; but discretionary +9.6pp and real estate +6.9pp (against history); tech −5.7pp, GDX −14.3pp.
+- gpt-6-astra round 1 "not safe" (5 blocking: cycle dates incl. 1987-01 being easing, the significance count, the healthcare overlap after beta, shared months, French "Ships" ≠ tankers / "RlEst" ≠ homebuilders) → rebuilt. Round 2: overstated utilities/cash wording, and the 1987 exclusion was unsupported; the DFEDTAR check showed 5+ hikes in 1987, so it was added as a 15th cycle (healthcare 10/14 → 10/15, p 0.151).
+
+**Files created**: rate_hike_sectors/report_en.md, rate_hike_sectors/report_cn.md, rate_hike_sectors/run_regimes.py, rate_hike_sectors/data/*.csv, rate_hike_sectors/charts/hike_vs_crisis_scatter.png
+**Files updated**: index.md, README.md, Prompt_Log_EN.md, Prompt_Log_CN.md
