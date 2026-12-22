@@ -2153,3 +2153,21 @@ No tanker-specific negative headline was found today, and freight futures were f
 
 **Files created**: gold_fed/report_en.md, gold_fed/report_cn.md, gold_fed/run_gold_fed.py, gold_fed/data/*.csv, gold_fed/charts/*.png
 **Files updated**: volcker_warsh/run_volcker_warsh.py, volcker_warsh/report_en.md, volcker_warsh/report_cn.md, volcker_warsh/data/*.csv, volcker_warsh/charts/*.png, .github/copilot-instructions.md, index.md, README.md, Prompt_Log_EN.md, Prompt_Log_CN.md
+
+---
+
+## Prompt 94: Gold × Fed — one-month review of the hypothesis
+**Date**: December 22, 2026
+
+**User request**: there have been a few interest-rate increases; review our gold hypothesis and figure out how good it is.
+
+**Findings** (§14 of gold_fed report; `gold_fed/run_review_2026_12.py`):
+- Premise: the Fed hiked once since 19 Nov (9 Dec, +25bp, unanimous, 4.00–4.25%), but the Fed, ECB (+25bp, 17 Dec) and BoJ (~1.5%, 18 Dec) all hiked within nine days; the BoE held 5–4.
+- Gold US$3,742 (18 Nov) → low US$3,515 (20 Nov) → US$3,636 (21 Dec): −2.8% USD, 0.0% EUR, −1.5% JPY. Sideways through three hikes.
+- Consistent (not established): the net factor-only discrepancy was small (fitted −2.2 vs actual −1.7 log-%, significance untested); no fall on the hike itself (GLD +2.4% on 9 Dec, −4.1% on 10 Dec with CPI and the dollar); SEP median 4.6% end-2027 overlaps the corrected 4.375–4.625% range; no signpost triggered.
+- Against: core CPI YoY 2.57% → 2.93% (but 3m annualised 3.75% → 3.56%: mixed); DXY +2.2% to 106.16; 2026 weaker than both sub-200-day analogs at 22 days (−2.8% vs +13.2% / +2.6%); first ETF outflow in five months (−21t); the Kinross torque ordering reversed on the rebound.
+- Grade: holding, not proven. End-2028 weights kept at 25/35/30/10 as a judgment call. Downside thresholds to monitor: DXY > 108, core 3m annualised > 4%.
+- gpt-6-astra: v1 "not safe" (2 blocking: the factor fit was framed as validation; the event study was framed as identification) + 8 should-fix (dated endpoints, the miner common date, CPI-month decomposition, grades, the invented weight rule) → all fixed. Confirmation round: residual validation wording, inflation-drift framing, and a silver figure that had no saved calculation (corrected to −6.8%) → fixed.
+
+**Files created**: gold_fed/run_review_2026_12.py, gold_fed/data/review_2026_12_*.csv, gold_fed/charts/review_2026_12_analogs.png
+**Files updated**: gold_fed/report_en.md, gold_fed/report_cn.md, index.md, Prompt_Log_EN.md, Prompt_Log_CN.md

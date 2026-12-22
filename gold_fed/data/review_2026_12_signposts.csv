@@ -1,0 +1,8 @@
+signpost,at_19nov_page,now,upper_bucket_trigger,lower_bucket_trigger,status
+10y real yield (%),2.88,2.84,< 2.50,> 3.25 sustained,neither
+DXY,103.86000061035156,106.16000366210938,< 100,> 108,neither
+Core CPI 3m annualised (%),3.75,3.56,< 3,> 4,neither
+"Dec hike / terminal (median, end-2027)",4.125,4.6,terminal <= 4.50,terminal >= 5.00 or 50bp,neither (25bp; median 4.6%)
+Gold-ETF holdings (t),4275.0,4254.0,flat or rising,outflow > 5% from high,neither (-0.5% from high)
+"Central-bank buying, reported (t)",40.0,40.0,>= Q3 pace,< 150t/qtr (estimated total),neither yet (Oct reported 40t = Q3 reported pace; Q4 total due Feb)
+CFTC managed money net (context),112341.0,106910.0,-,-,context only

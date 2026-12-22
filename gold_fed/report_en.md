@@ -10,6 +10,8 @@ title: Gold × the Warsh Fed — Where Are We? (Nov 19, 2026)
 > **The user's ask:** *"Gold has gone down pretty fast, now at 3,600. Re-review everything we talked about on gold, take in the whole Fed rate-hike thing, and see where we are."* Decision context: **cycle position only** (no buy/sell decision), **2–5 year horizon**.
 
 > **TL;DR**
+> **🔄 Update 22 Dec 2026:** one month on, after hikes by the Fed, ECB and BoJ, see **[§14 — One-month review](#14--one-month-review-22-dec-2026-how-good-was-the-19-nov-hypothesis)**. Verdict: holding, not proven; no signpost has triggered; the dollar has deteriorated and the inflation evidence is mixed.
+>
 > - **The move:** gold **~US$3,590** (19-Nov evening futures quote), **−32.6% from the US$5,318 closing high of 29 Jan 2026** and **−21.0% since our [3 Sep gold-miners report](../gold_miners/report_en)**. The high came **the day before Warsh was nominated**. On 30 Jan silver futures fell **31.4%** *(press)*; silver is now **−63%** from its high.
 > - **The Fed:** one hike so far (16 Sep, to 3.75–4.00%). It **held on 28 Oct by 10–2**, with both dissenters wanting a hike. The minutes say *"nearly all"* officials expect a December hike; futures price it at **~95%** *(press)*. Inflation is re-accelerating: **3-month annualised 5.7% headline / 3.75% core**.
 > - **Market rates moved further than the policy rate.** The 10-year real yield is **2.88%, the highest since November 2008**. The dollar index is **+7.9%** since the gold peak. Against CPI, though, the policy rate is still only **+0.16pp (headline) / +1.31pp (core)**.
@@ -482,4 +484,110 @@ The companion fix to `volcker_warsh/run_volcker_warsh.py` (date-aligned YoY, pin
 
 ---
 
-*Analysis and education only. **Not investment advice.** Every computed number is reproducible from `run_gold_fed.py`. Every 2026 event is flagged as point-in-time. Every claim the adversarial review blocked has been withdrawn, not reworded.*
+## §14 — One-month review (22 Dec 2026): how good was the 19-Nov hypothesis?
+
+> **The user's ask (22 Dec):** *"There have been a few interest-rate increases. Review our hypothesis and figure out how good it is."*
+>
+> **Premise check:** the **Fed** hiked **once** since 19 Nov (9 Dec, +25bp, unanimous, to 4.00–4.25%; two hikes this cycle). But **three major central banks hiked within nine days**: Fed (9 Dec), **ECB** (+25bp, deposit rate 2.75%, 17 Dec) and **BoJ** (to ~1.5%, 7–2, 18 Dec). The **BoE held, 5–4**, with four votes for a hike *(Fed, ECB and BoE primary; BoJ via press)*. So "a few hikes" is right globally. Our 19-Nov page was US-only.
+
+> **TL;DR of the review**
+> - **Gold:** US$3,742 (18-Nov close) → **low US$3,515 on 20 Nov** → **US$3,636** (21 Dec). That is **−2.8% in USD, +0.0% in EUR, −1.5% in JPY** (currency translations, not independent tests). Through three central-bank hikes, gold went **sideways**.
+> - **Consistent with the page (but not establishing it):** (1) GLD **rose 2.4%** on the Fed decision day; ECB and BoJ announcement effects were not isolated; (2) the **net factor-only discrepancy** was **+0.4 log-%** through 18 Dec (fitted −2.2 vs actual −1.7); its components and persistence are unknown; (3) the Fed's **median projection (4.6% end-2027) overlaps** the corrected 4.375–4.625% range, with the outcome pending; (4) **no signpost triggered**.
+> - **What went against us:** (1) **core CPI YoY rose** 2.57% (Sep) → **2.93%** (Nov), although the 3-month annualised rate *eased* (3.75% → 3.56%), so the **inflation evidence is mixed**; (2) the **dollar rose another 2.2%** (DXY 106.16, 1.84 points below the 108 trigger); (3) after its 18-Nov crossing, **2026 has started weaker than both sub-200-day analogs** (descriptive, n = 2); (4) the **first gold-ETF outflow in five months** (−21t, −0.5% from the high).
+> - **Grade: holding, not proven.** One month cannot test a 2–5-year view. No pre-set trigger has fired. **The dollar deteriorated; the inflation evidence is mixed**, with the specified 3-month indicator improving. I keep the weights unchanged as a **judgment call**, not a rule (§14.5).
+> - **Education/analysis, NOT investment advice.**
+
+![Analog paths after the −15% crossing](charts/review_2026_12_analogs.png)
+
+### §14.1 What happened (computed; `run_review_2026_12.py`)
+
+| | 18 Nov (page) | Now | Change |
+|---|---|---|---|
+| Gold (GC=F) | 3,741.9 | **3,635.9** (21 Dec) | −2.8%; low 3,515.4 on 20 Nov (−6.1%) |
+| Fed funds upper bound | 4.00% | **4.25%** | +25bp (9 Dec) |
+| 10y real yield | 2.88% | **2.84%** (18 Dec) | −4bp; range 2.73–2.95% |
+| 10y breakeven | 2.19% | 2.15% (21 Dec) | −4bp (−5bp to 18 Dec, the factor-check endpoint) |
+| DXY | 103.86 | **106.16** (21 Dec) | **+2.2%** (+2.3% to 18 Dec, the factor-check endpoint) |
+| Headline CPI YoY (date-aligned) | 3.72% (Sep) | **3.73%** (Nov) | flat; Nov m/m −0.1% on gasoline −8.6% *(BLS)* |
+| **Core CPI YoY** | 2.57% (Sep) | **2.93%** (Nov) | **+0.36pp** |
+| Core CPI 3m annualised | 3.75% (Oct) | **3.56%** (Nov) | **−0.19pp** |
+| **Real policy rate proxy** (target mid − CPI YoY) | +0.16 / +1.31pp (Sep CPI) | +0.40 / **+1.19pp** (Nov CPI) | see §14.2, opposing point 1 |
+| CFTC managed money net | +112,341 (10 Nov) | +106,910 (16 Dec) | low +92,294 (1 Dec); never net short. *The primary file lists 14 and 16 Dec position dates; the anomaly is unexplained* |
+| Gold-ETF holdings (WGC) | 4,275t (Oct) | **4,254t** (Nov) | −21t, −US$1.6bn; first outflow in five months |
+| Central banks (reported, WGC) | Q3 reported 120t (≈40t/month) | **Oct 40t** (China 26t, Poland 17t); PBoC 25 straight months | same reported pace |
+
+### §14.2 Step 1 — Concise draft (the review's conclusion)
+
+**Core conclusion:** **One month of observations is consistent with the 19-Nov page's mechanisms but does not establish them, and its main claim, the 2–5-year path, has not been tested.** Through three central-bank hikes, the net factor-only discrepancy was small (+0.4 log-% through 18 Dec); its components and persistence are unknown. The dollar moved the wrong way; the inflation evidence is mixed. Neither has crossed a pre-set trigger.
+
+*Supporting (claim → evidence):*
+1. **The factor-only discrepancy was small this month** → 18 Nov–18 Dec: fitted −2.2 log-%, actual −1.7, discrepancy +0.4. *Caveats:* this is **conditional attribution using realised inputs, not a forecast**; the excluded 2006–21 drift (~+0.14%/week) alone is worth ~+0.6 log-points over the window; **significance and persistence are untested.** **Obtained (`review_2026_12_factor_oos.csv`).**
+2. **GLD rose on the Fed decision day** → GLD **+2.4%** from the 8-Dec to the 9-Dec close (decision 14:00, press conference 14:30) as the 10y real yield fell 7bp *(Reuters: Warsh "more dovish than the dot plot")*. Then **−4.1%** on 10 Dec as DXY rose 1.0%, with the November CPI released that morning. Net **−1.9%** over two days. **This is co-movement consistent with the dollar and real-yield channels, not an identification of them.** n = 1, the hike was ~fully priced, and yields and FX are themselves channels of policy.
+3. **The Fed projection overlaps the corrected range** → December SEP median **4.6%** for end-2027 (primary), inside the corrected Volcker→Warsh range of 4.375–4.625%. **This is a projection, not an outcome**, and the range was a conditional calculation published only on 19 Nov.
+
+*Opposing (claim → evidence):*
+1. **Core inflation moved against the page, on the YoY measure** → core YoY 2.57% → 2.93%. Decomposing the real-rate proxy: **holding November core fixed, the hike raised it from +0.95 to +1.20pp**; the fall from +1.31 (Sep-CPI basis) to +1.19 comes from **core rising**, not from the hike. A ~+2pp real rate on core would now imply a **~4.9% nominal midpoint**, conditional on unchanged inflation (not an estimate of the terminal rate). *But* core 3m annualised **eased** 3.75% → 3.56%. **Mixed.**
+2. **The price path started weaker than both analogs** → 22 trading days after the first close ≥15% below the 200-day: 2008 **+13.2%**, 2013 **+2.6%**, 2026 **−2.8%**. Alignment is on the first breach (no hindsight trough), but the starting gaps differ (−17%, −18%, −16%) and n = 2. **Descriptive only; not evidence against an eventual 2008-type recovery.**
+
+**Unknown:** Q4 central-bank totals (WGC, Feb-2027); whether 20 Nov was the low; BoJ vote detail; the cause of the 10-Dec fall (CPI, dot digestion and the dollar are not separable).
+
+### §14.3 Step 2 — Strict peer review (of §14.2, not a rewrite)
+
+1. **Facts that need verification:** the BoJ rate and vote (press). The CFTC 14/16-Dec position dates. The press claim that Warsh "did not submit" projections (unverified, not used). The Hormuz transit counts (tracker, not IMF PortWatch).
+2. **Logical leaps:** a one-month factor discrepancy is **one observation**; without a prediction interval it cannot "validate" anything. The event window **overlaps a CPI release** and uses close-to-close data, not intraday data, around a priced decision.
+3. **Missing competing explanations (all untested here):** **BoJ hike → yen-funded deleveraging** (gold fell less in JPY: −1.5%); **ECB hike → EUR** (gold flat in EUR, but that is a currency translation, not a causal test); **Hormuz partial reopening** (trackers show escorted transits rising; Brent ~US$88) and a smaller geopolitical premium; **silver and liquidation dynamics** (silver −6.8% vs gold −2.8%, 18 Nov–21 Dec); **term premium and TIPS liquidity**.
+4. **Primary sources to add:** the full December SEP dot distribution; the BoJ statement; WGC Q4 Gold Demand Trends; intraday gold around 9 Dec; policy-surprise measures (e.g. 2-year yield change in a 30-minute window).
+5. **Speculation, not fact:** "the low is in"; "non-factor selling is exhausted"; any reweighting of the end-2028 buckets; any claim that the hikes did or did not *cause* gold's moves.
+
+### §14.4 Hypothesis scorecard
+
+| 19-Nov claim | One month later | Grade |
+|---|---|---|
+| Rates and the dollar fit ~30% of the Jan–Nov fall; the rest is not identified | Net factor-only discrepancy +0.4 log-% through 18 Dec; components and persistence unknown | ⏳ **Consistent; not established** |
+| Hiking alone is not bearish; the level of real rates matters | 3 central-bank hikes, gold −2.8% USD. Day-of co-movement with yields and the dollar | ⏳ **Consistent, not identified** (n = 1) |
+| The Fed is "chasing a moving target" | Core YoY +0.36pp, but core 3m annualised −0.19pp | ⚠️ **Mixed inflation evidence** |
+| Corrected Fed path: ~2–3 more hikes, to 4.375–4.625% | One delivered; SEP median 4.6% end-2027 | ⏳ **Projection overlaps the range; outcome pending** |
+| Market real yield is the active headwind; watch > 3.25% | 2.73–2.95%, never near the trigger | ⏳ **Untested** |
+| Net-short capitulation is not necessary for a low | Funds stayed ≥ +92k around the 20-Nov low | ⏳ **Consistent only if 20 Nov holds** (unknown) |
+| Sub-200-day analogs: 2008 (+36%) vs 2013 (−2.5%) | 2026 weaker than both at 22 days | ⚠️ **Descriptive; no support yet for the 2008 path** |
+| Official and ETF demand sets direction, not a floor | CB Oct 40t (same reported pace); ETF −21t | ⏳ **Mixed, no trigger** |
+| Torque ordering (Kinross > Agnico > Newmont) | From the common 20-Nov close: NEM +13.0%, AEM +11.4%, **KGC +6.6%**; gold futures +3.4%, GLD +2.6% | ⚠️ **Held on the way down; reversed on the one-month rebound** |
+| Volcker→Warsh S1: oil eases → headline falls → the case for hikes dissolves | Brent ~US$88; Nov headline m/m −0.1% (gasoline −8.6%), core YoY up; the Fed still hiked | ⚠️ **Half-right:** the headline channel worked; the policy conclusion has not |
+
+### §14.5 Signposts and weights
+
+| Signpost | 19 Nov | Now | Trigger hit? |
+|---|---|---|---|
+| 10y real yield | 2.88% | 2.84% | No (needs < 2.50 or > 3.25) |
+| DXY | 103.86 | **106.16** | No; **1.84 points below 108** |
+| Core CPI 3m annualised | 3.75% | 3.56% | No (needs < 3 or > 4) |
+| December hike / terminal | — | 25bp; SEP median 4.6% | No (needs ≤ 4.50 or ≥ 5.00 / 50bp) |
+| Gold-ETF holdings | 4,275t | 4,254t (−0.5%) | No (needs > 5% outflow) |
+| Central-bank buying | Q3 321t (est.) | Oct 40t reported | Not yet testable (Q4 due Feb-2027) |
+
+**End-2028 weights: kept at 25 / 35 / 30 / 10, as a judgment call.** The page defined signposts but no rule that weights may change *only* on a trigger, so keeping them is a choice, not an obligation. The missing Q4 data is not evidence that the probabilities are unchanged. **Two downside thresholds to monitor: DXY > 108 and core 3m annualised > 4%** (cross-indicator proximity is not calibrated; core 3m moved *away* from its threshold this month). Gold at US$3,636 sits just above the US$3,600 bucket boundary.
+
+### §14.6 GPT-6-Astra review of this section (Rule 4b)
+
+**Verdict on the first draft of §14: "Not safe to publish unchanged"** (2 blocking, 9 should-fix, 1 minor). All findings were verified and upheld.
+
+| # | Finding | Severity | Action |
+|---|---|---|---|
+| 1 | The factor check was called "fitted almost exactly / drag stopped / better at month-scale". It is conditional attribution with realised inputs; the excluded drift (~+0.6) exceeds the +0.4 residual; no prediction interval | BLOCKING | **Withdrawn.** Now "small factor-only discrepancy; significance and persistence untested" |
+| 2 | "Gold traded the dollar and yields, not the hike" is not identified (n = 1, priced hike, CPI overlap, yields and FX are policy channels) | BLOCKING | **Withdrawn.** Now "co-movement consistent with, not identifying" |
+| 3 | DXY +2.3% / breakeven −5bp were 18-Dec figures in a 21-Dec table | SHOULD-FIX | Dated both: **+2.2% / −4bp to 21 Dec**; 18-Dec values labelled as the factor endpoint |
+| 4 | The miner rebound used each stock's *own* low, not the 20-Nov low | SHOULD-FIX | Recomputed from the **common 20-Nov close** (Western names unchanged; Zijin H 6.9%, Zhaojin H 7.2%) |
+| 5 | The real-rate comparison mixed CPI months | SHOULD-FIX | Decomposed: hike **+0.95 → +1.20pp** at fixed Nov core; the fall comes from core rising. 4.9% labelled conditional |
+| 6 | "Confirmed, and worse than stated" ignored core 3m annualised easing | SHOULD-FIX | Regraded **"mixed inflation evidence"** |
+| 7 | "Fed path on target": a projection, not an outcome | SHOULD-FIX | Regraded **"projection overlaps range; outcome pending"** |
+| 8 | Analog comparison over-read (different starting gaps, n = 2) | SHOULD-FIX | Labelled **descriptive; not evidence against a 2008-type path** |
+| 9 | Missed alternatives (BoJ/yen deleveraging, ECB/EUR, Hormuz, silver, term premium) | SHOULD-FIX | Listed in §14.3(3) as untested |
+| 10 | "Weights unchanged by the page's own rules" invented a rule | SHOULD-FIX | Restated as a **judgment call** |
+| 11 | CFTC 14/16-Dec dates unverified | SHOULD-FIX | Checked: they are in the **primary CFTC file as published**; the anomaly is noted |
+| 12 | "mid ÷ CPI"; "56% of the way to 108" | MINOR | → "mid − CPI YoY"; "1.84 points below 108" |
+
+**Confirmation round: still "not safe unchanged"** (2 blocking, 2 should-fix, 2 minor); all fixed. The TL;DR and conclusion still implied validation ("mechanisms behaved as described", "the decline did not extend", "did not fall on the hikes" generalised from one Fed day) → reworded to "consistent with, not establishing". "Core inflation drifting toward the lower buckets" contradicted the improving 3-month signpost → "mixed". **A silver figure (−8.1%) had no saved calculation; once computed on the 21-Dec common date it is −6.8%**, now in the script output. The severity count was fixed, and the footer now names the review script.
+
+---
+
+*Analysis and education only. **Not investment advice.** §1–§13 numbers are reproducible from `run_gold_fed.py`; §14 numbers from `run_review_2026_12.py`. Every 2026 event is flagged as point-in-time. Claims the adversarial reviews blocked have been withdrawn or restated as recorded in §11 and §14.6.*

@@ -19,6 +19,7 @@ A re-review of every gold call in this repo (portfolio, gold miners, Volcker→W
 Key findings:
 - Gold is −32.6% from the US$5,318 close of 29 Jan (the day before Warsh's nomination), already deeper than 2008 (−29.7%). On the stable 2006–21 relationship, real yields and the dollar fit ~30% of the fall [95% CI 24–35%]; the rest is not identified
 - In every Fed tightening that ended at a real policy rate of +5pp or more, gold fell (5/5, all 1980–86). Below that the record is mixed. Today: +0.2 / +1.3pp, while the 10-year real yield (2.88%) is at its highest since Nov-2008
+- 🔄 **22 Dec review (§14):** after hikes by the Fed, ECB and BoJ, gold moved sideways (−2.8% USD, flat in EUR). Consistent with the page's mechanisms but not establishing them; no signpost triggered; the dollar has deteriorated (+2.2%) and the inflation evidence is mixed. Verdict: holding, not proven
 - Corrections to our own work: the Volcker→Warsh CPI was 3.35%/2.45%, not 3.71%/2.76% (13-month comparison bug). The Sep-3 miner torque ordering was confirmed. gpt-6-astra withdrew 7 draft claims, including "every low since 2013 had funds net short" (true at only 4 of 8)
 
 ### 🏠 Lennar vs Mitsui Fudosan: Is Berkshire's Homebuilder at a Cycle Turning Point? (November 9, 2026)

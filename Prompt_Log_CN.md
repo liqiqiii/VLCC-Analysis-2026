@@ -2129,3 +2129,21 @@ BWET 是 Breakwave 油轮运价 ETF，持有油轮**运费期货**，因此是�
 
 **文件创建**：gold_fed/report_en.md、gold_fed/report_cn.md、gold_fed/run_gold_fed.py、gold_fed/data/*.csv、gold_fed/charts/*.png
 **文件更新**：volcker_warsh/run_volcker_warsh.py、volcker_warsh/report_en.md、volcker_warsh/report_cn.md、volcker_warsh/data/*.csv、volcker_warsh/charts/*.png、.github/copilot-instructions.md、index.md、README.md、Prompt_Log_EN.md、Prompt_Log_CN.md
+
+---
+
+## Prompt 94：黄金 × 美联储——假设的一个月复盘
+**日期**：2026年12月22日
+
+**用户请求**：已经加了几次息；复盘我们关于黄金的假设，看看它到底好不好。
+
+**发现**（gold_fed 报告 §14；`gold_fed/run_review_2026_12.py`）：
+- 前提：11月19日以来美联储只加息一次（12月9日，+25bp，全票，4.00–4.25%），但美联储、欧洲央行（+25bp，12月17日）、日本央行（约 1.5%，12月18日）在九天内都加了息；英国央行以 5–4 按兵不动。
+- 黄金 3,742 美元（11月18日）→ 低点 3,515 美元（11月20日）→ 3,636 美元（12月21日）：美元计 −2.8%，欧元计 0.0%，日元计 −1.5%。三次加息期间横盘。
+- 一致（但未被证明）：纯因子净偏差很小（拟合 −2.2，实际 −1.7 对数 %，显著性未检验）；加息本身没有导致下跌（GLD 12月9日 +2.4%，12月10日随 CPI 和美元 −4.1%）；SEP 2027 年底中位数 4.6% 与更正后的 4.375–4.625% 区间重叠；没有路标被触发。
+- 不利：核心 CPI 同比 2.57% → 2.93%（但 3 个月年化 3.75% → 3.56%：好坏参半）；美元指数 +2.2% 至 106.16；第 22 天时 2026 年弱于两个低于 200 日均线的类比（−2.8% vs +13.2% / +2.6%）；五个月来首次 ETF 流出（−21 吨）；反弹中 Kinross 的杠杆顺序反转。
+- 评级：仍成立，但未被证明。2028 年底权重维持 25/35/30/10，属于判断。需关注的下行阈值：美元指数 > 108，核心 3 个月年化 > 4%。
+- gpt-6-astra：v1"不可发布"（2 项阻断：把因子拟合当成验证；把事件研究当成识别）+ 8 项应修（端点日期、矿企共同起点、CPI 月份拆分、评级、凭空编出的权重规则）→ 全部修正。确认轮：残留的"已验证"措辞、通胀漂移的表述，以及一个没有保存计算的白银数字（更正为 −6.8%）→ 已修正。
+
+**文件创建**：gold_fed/run_review_2026_12.py、gold_fed/data/review_2026_12_*.csv、gold_fed/charts/review_2026_12_analogs.png
+**文件更新**：gold_fed/report_en.md、gold_fed/report_cn.md、index.md、Prompt_Log_EN.md、Prompt_Log_CN.md
