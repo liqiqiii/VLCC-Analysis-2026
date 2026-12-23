@@ -2190,3 +2190,30 @@ No tanker-specific negative headline was found today, and freight futures were f
 
 **Files created**: rate_hike_sectors/report_en.md, rate_hike_sectors/report_cn.md, rate_hike_sectors/run_regimes.py, rate_hike_sectors/data/*.csv, rate_hike_sectors/charts/hike_vs_crisis_scatter.png
 **Files updated**: index.md, README.md, Prompt_Log_EN.md, Prompt_Log_CN.md
+
+---
+
+## Prompt 96: Chat follow-ups — can T-bills beat every industry? Which industries lead from hike to cut?
+**Date**: December 22, 2026
+
+**User request** (CN): (1) "So you mean SGOV can actually beat every industry?" (2) "From hiking to cutting, which industry has the biggest return?"
+
+**Findings** (chat-only; Ken French 12/49 industries, Fama-French RF as an SGOV proxy; not published as a page, not Astra-reviewed):
+- (1) No. 1955-01→2026-10: T-bills 4.2%/yr vs market 10.9%; all 12 industries 9.0–13.0%. T-bills beat the market in 28% of rolling 12-month windows. Real-time rule "switch to T-bills at the first hike": T-bills beat the market in 6/15 (12m), 5/15 (24m), 3/15 (36m) cycles. The bear-market "0–1 of 8" result only holds for hindsight-dated peak-to-trough windows.
+- (2) Rotation, not a single winner. First hike → first cut (n=15): health 14.3%/yr median (10/15 beat the market), durables worst 2.7% (1/15); tobacco 12/15. Pause, last hike → first cut (n=11, cumulative): tobacco +14.1%, health +12.4%, utilities +6.4% (8/11); market only +0.5%. First cut → +12m: staples +24.2% (13/15), retail +19.6% (12/15), durables +19.6%, construction +24.8% (11/15). 2026 is still in the first phase. Pre-1983 cut dates are approximate.
+
+---
+
+## Prompt 97: Low-P/E screen — S&P 500 + Nasdaq-100 vs own history and industry; Lennar and rates
+**Date**: December 22–23, 2026
+
+**User request** (CN): which S&P 500 / Nasdaq-100 companies have a P/E well below their own and their industry's average, and why? Lennar-type turnarounds, or valuations pressed by high rates? Then: "review with gpt6.3 astra"; then "push it to remote".
+
+**Findings** (`low_pe_screen/run_screen.py`; SEC companyfacts, yfinance, Wikipedia constituents frozen 22-Dec-2026):
+- Screen A (P/E ≤ 0.7× own 10y median AND ≤ 0.7× peer median, peers self-excluded and CIK-de-duplicated, freshness ≥ 1-May-2026): 52 hits, 18 unflagged; robust core of 7 across 0.6/0.7, 5y/10y and filing-date pricing: ADBE, INTU, ADSK, FICO, PYPL, ZTS, BMY. Reasons (one dated source each, hypotheses): AI-disruption fears (ADBE, INTU, ADSK); policy (FICO: FHFA allowed VantageScore, no revenue loss shown); PYPL execution; ZTS demand; BMY patent cliff.
+- Rates (descriptive): rate-sensitive share with P/E ≤ 0.7× own is 10.7% vs 25.5% for others; P/B 8.3% vs 22.6%; medians 0.95× vs 1.00× (P/E), 1.08× vs 1.02× (P/B). Not causal.
+- Lennar: P/E 11.9 (SEC, through Q3) / 18.2 (Yahoo, incl. Q4), not low; P/B 0.70 = 0.51× own, 0.44× homebuilder peers (DHI 0.96×, PHM 1.04×); earnings/book 3.8–5.9% vs DHI 11.9%, PHM 13.2%, so part of the discount is lower profitability. "Lennar-like": HRL, LYB, PFE, LEN (WAT excluded: BD merger raised book equity).
+- gpt-6.3-astra round 1 BLOCKING on v1: SEC EPS null for every "M" ticker (silent download failure), Lennar's FY2025 missing, stale histories, Yahoo EPS mismatches, sector-proxy peers, non-robust counts, causal rate claim → rebuilt on companyfacts with retries, merged EPS concepts, first-filed EPS, SEC TTM, SEC book value, flags and sensitivities. Round 2: stale data in peer medians, first-filed sort order, Lennar-like definition, GOOG/GOOGL peer double-count, rates wording → fixed; the core of 7 is unchanged.
+
+**Files created**: low_pe_screen/report_en.md, low_pe_screen/report_cn.md, low_pe_screen/run_screen.py, low_pe_screen/data/*.csv, low_pe_screen/data/raw/*
+**Files updated**: index.md, README.md, Prompt_Log_EN.md, Prompt_Log_CN.md

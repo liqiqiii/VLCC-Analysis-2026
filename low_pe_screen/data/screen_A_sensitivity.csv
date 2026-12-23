@@ -1,0 +1,4 @@
+threshold,hits_10y,hits_industry_qualified,hits_5y,hits_filing_date_price,unflagged
+0.6,33,18,32,33,7
+0.7,52,30,47,55,18
+0.8,74,43,72,77,28

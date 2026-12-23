@@ -10,6 +10,17 @@ title: VLCC Analysis Hub
 
 ## 📊 研究报告 | Research Reports
 
+### 🔎 Which S&P 500 / Nasdaq-100 Stocks Trade Far Below Their Own and Their Industry's P/E — and Why? (December 23, 2026)
+
+A screen of 518 stocks against each company's own 10-year P/E and P/B history and its peers (SEC XBRL data), a P/B lens for Lennar-type turnarounds, and a test of the "high rates" explanation.
+
+**[📄 Report (EN) →](low_pe_screen/report_en)** | **[中文版 →](low_pe_screen/report_cn)** | **[data + code →](https://github.com/liqiqiii/VLCC-Analysis-2026/tree/master/low_pe_screen)**
+
+Key findings:
+- 52 names have P/E ≤ 70% of both their own 10-year median and their peer median; 7 pass every robustness variation: ADBE, INTU, ADSK (AI-disruption fears), FICO (VantageScore policy), PYPL, ZTS, BMY
+- Rate-sensitive companies have fewer deep discounts vs their own history (P/E: 10.7% vs 25.5%; P/B: 8.3% vs 22.6%). Descriptive, not causal
+- Lennar is invisible to a P/E screen (trough earnings make P/E high) but cheap on P/B (0.51× own, 0.44× peers), partly reflecting a lower return on book (3.8–5.9% vs DHI 11.9%). gpt-6.3-astra reviewed it twice (v1 had missing SEC data for every "M" ticker), and it was rebuilt
+
 ### 🧭 Which Industries Work in Rate Hikes, in Crises, and in Both? (December 22, 2026)
 
 70 years of US industry returns (Ken French, 1955–2026) across 15 Fed tightening cycles, 10 recessions and 8 bear markets: which sectors beat the market in each, and where they overlap.

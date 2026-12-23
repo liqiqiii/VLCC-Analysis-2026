@@ -6,6 +6,10 @@ Multi-model AI-powered deep dive into the VLCC (Very Large Crude Carrier) super 
 
 ## Reports
 
+### Low-P/E Screen — S&P 500 + Nasdaq-100 vs Own History and Peers (December 23, 2026)
+- **[Low-P/E screen EN](low_pe_screen/report_en.md) | [低市盈率筛选 CN](low_pe_screen/report_cn.md)**: code and data in [`low_pe_screen/`](low_pe_screen/)
+- Robust core of 7 (ADBE, INTU, ADSK, FICO, PYPL, ZTS, BMY); rate-sensitive names have fewer deep discounts; Lennar is cheap only on P/B, partly because of a lower ROE
+
 ### Rate Hikes vs Crises — Which Industries Work, and Where They Overlap (December 22, 2026)
 - **[Rate-hike sectors EN](rate_hike_sectors/report_en.md) | [加息与危机行业 CN](rate_hike_sectors/report_cn.md)**: code and data in [`rate_hike_sectors/`](rate_hike_sectors/)
 - No robust overlap; healthcare/pharma are the fragile best candidates; staples win recessions 9/10; energy wins tightening cycles but loses recessions; nothing beats T-bills in bear markets

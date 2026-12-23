@@ -2166,3 +2166,30 @@ BWET 是 Breakwave 油轮运价 ETF，持有油轮**运费期货**，因此是�
 
 **文件创建**：rate_hike_sectors/report_en.md、rate_hike_sectors/report_cn.md、rate_hike_sectors/run_regimes.py、rate_hike_sectors/data/*.csv、rate_hike_sectors/charts/hike_vs_crisis_scatter.png
 **文件更新**：index.md、README.md、Prompt_Log_EN.md、Prompt_Log_CN.md
+
+---
+
+## Prompt 96：对话追问——国库券能跑赢所有行业吗？从加息到降息，哪些行业领涨？
+**日期**：2026年12月22日
+
+**用户请求**：(1)"所以你的意思是实际上 SGOV 可以跑赢所有行业？"(2)"那么在加息到降息周期的时候，什么行业是收益最大的？"
+
+**发现**（仅在对话中；Ken French 12/49 行业，用 Fama-French RF 代替 SGOV；未做成页面，未经 Astra 评审）：
+- (1) 不能。1955年1月→2026年10月：国库券年化 4.2%，大盘 10.9%；12 个行业为 9.0–13.0%。滚动 12 个月窗口中，国库券只有 28% 的时间跑赢大盘。可实时执行的规则"首次加息时转为国库券"：国库券跑赢大盘的周期数为 6/15（12 个月）、5/15（24 个月）、3/15（36 个月）。熊市中"0–1/8"的结果只在事后划定的高点到低点区间内成立。
+- (2) 是轮动，没有单一赢家。首次加息 → 首次降息（15 轮）：医疗年化中位数 14.3%（10/15 跑赢大盘），耐用品最差 2.7%（1/15）；烟草 12/15。暂停期，最后一次加息 → 首次降息（11 轮，累计）：烟草 +14.1%，医疗 +12.4%，公用事业 +6.4%（8/11）；大盘只有 +0.5%。首次降息 → 之后 12 个月：必需消费 +24.2%（13/15），零售 +19.6%（12/15），耐用品 +19.6%，建筑 +24.8%（11/15）。2026 年仍处在第一阶段。1983 年前的降息日期为近似值。
+
+---
+
+## Prompt 97：低市盈率筛选——标普500 + 纳斯达克100 相对自身历史与行业；Lennar 与利率
+**日期**：2026年12月22–23日
+
+**用户请求**：标普500 和纳斯达克100 中，哪些公司的市盈率远低于自身和行业的平均水平，为什么？是 Lennar 式的困境反转，还是被高利率压了估值？之后："用 gpt6.3 astra 评审"；再之后："推送到远端"。
+
+**发现**（`low_pe_screen/run_screen.py`；SEC companyfacts、yfinance、2026年12月22日冻结的维基百科成分股）：
+- 筛选 A（P/E ≤ 自身 10 年中位数的 0.7 倍，并且 ≤ 同行中位数的 0.7 倍；同行排除自身并按 CIK 去重；数据不早于 2026年5月1日）：命中 52 家，无标记 18 家；在 0.6/0.7、5 年/10 年和申报日价格下都成立的稳健核心 7 家：ADBE、INTU、ADSK、FICO、PYPL、ZTS、BMY。原因（每家一篇带日期的来源，属于假设）：担心 AI 冲击（ADBE、INTU、ADSK）；政策（FICO：FHFA 允许 VantageScore，未见收入受损）；PYPL 执行问题；ZTS 需求；BMY 专利悬崖。
+- 利率（描述性）：利率敏感公司中 P/E ≤ 自身 0.7 倍的比例为 10.7%，其他公司为 25.5%；P/B 为 8.3% vs 22.6%；中位数 0.95× vs 1.00×（P/E）、1.08× vs 1.02×（P/B）。不是因果结论。
+- Lennar：P/E 11.9（SEC，截至 Q3）/ 18.2（Yahoo，含 Q4），并不低；P/B 0.70 = 自身的 0.51×、房屋建筑同行的 0.44×（DHI 0.96×，PHM 1.04×）；账面盈利率 3.8–5.9%，DHI 11.9%、PHM 13.2%，因此折价有一部分来自更低的盈利能力。"类 Lennar"：HRL、LYB、PFE、LEN（WAT 排除：与 BD 合并抬高了账面权益）。
+- gpt-6.3-astra 第一轮对 v1 判定"阻断"：所有以 "M" 开头的代码 SEC EPS 为空（下载失败但没有报错）、缺少 Lennar 的 FY2025、部分历史陈旧、Yahoo EPS 对不上、同行为大类代替、计数不稳健、利率结论带因果 → 改用 companyfacts 并加重试重建，合并 EPS 字段，采用首次申报 EPS、SEC 滚动 EPS、SEC 账面值，加入标记和敏感性检验。第二轮：同行中位数中的过期数据、首次申报的排序、"类 Lennar"的定义、GOOG/GOOGL 重复计为同行、利率部分的措辞 → 已修正；7 家核心不变。
+
+**文件创建**：low_pe_screen/report_en.md、low_pe_screen/report_cn.md、low_pe_screen/run_screen.py、low_pe_screen/data/*.csv、low_pe_screen/data/raw/*
+**文件更新**：index.md、README.md、Prompt_Log_EN.md、Prompt_Log_CN.md

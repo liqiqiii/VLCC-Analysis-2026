@@ -1,0 +1,519 @@
+ticker,name,gics_sector,sub_industry,cik,in_spx,icb_subsector,in_ndx
+A,Agilent Technologies,Health Care,Life Sciences Tools & Services,1090872.0,True,,False
+AAPL,Apple Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",320193.0,True,Computer Hardware,True
+ABBV,AbbVie,Health Care,Biotechnology,1551152.0,True,,False
+ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1559720.0,True,Diversified Commercial Services,True
+ABT,Abbott Laboratories,Health Care,Health Care Equipment,1800.0,True,,False
+ACGL,Arch Capital Group,Financials,Property & Casualty Insurance,947484.0,True,,False
+ACN,Accenture,Information Technology,IT Consulting & Other Services,1467373.0,True,,False
+ADBE,Adobe Inc.,Information Technology,Application Software,796343.0,True,Software,True
+ADI,Analog Devices,Information Technology,Semiconductors,6281.0,True,Semiconductors,True
+ADM,Archer Daniels Midland,Consumer Staples,Agricultural Products & Services,7084.0,True,,False
+ADP,Automatic Data Processing,Industrials,Human Resource & Employment Services,8670.0,True,Diversified Commercial Services,True
+ADSK,Autodesk,Information Technology,Application Software,769397.0,True,Software,True
+AEE,Ameren,Utilities,Multi-Utilities,1002910.0,True,,False
+AEP,American Electric Power,Utilities,Electric Utilities,4904.0,True,Electric Utilities,True
+AFL,Aflac,Financials,Life & Health Insurance,4977.0,True,,False
+AIG,American International Group,Financials,Multi-line Insurance,5272.0,True,,False
+AIZ,Assurant,Financials,Multi-line Insurance,1267238.0,True,,False
+AJG,Arthur J. Gallagher & Co.,Financials,Insurance Brokers,354190.0,True,,False
+AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure,1086222.0,True,,False
+ALAB,Astera Labs,,,1736297.0,False,Semiconductors,True
+ALB,Albemarle Corporation,Materials,Specialty Chemicals,915913.0,True,,False
+ALGN,Align Technology,Health Care,Health Care Supplies,1097149.0,True,,False
+ALL,Allstate,Financials,Property & Casualty Insurance,899051.0,True,,False
+ALLE,Allegion,Industrials,Building Products,1579241.0,True,,False
+AMAT,Applied Materials,Information Technology,Semiconductor Materials & Equipment,6951.0,True,Semiconductors,True
+AMCR,Amcor,Materials,Paper & Plastic Packaging Products & Materials,1748790.0,True,,False
+AMD,Advanced Micro Devices,Information Technology,Semiconductors,2488.0,True,Semiconductors,True
+AME,Ametek,Industrials,Electrical Components & Equipment,1037868.0,True,,False
+AMGN,Amgen,Health Care,Biotechnology,318154.0,True,Biotechnology,True
+AMP,Ameriprise Financial,Financials,Asset Management & Custody Banks,820027.0,True,,False
+AMT,American Tower,Real Estate,Telecom Tower REITs,1053507.0,True,,False
+AMZN,Amazon,Consumer Discretionary,Broadline Retail,1018724.0,True,Catalog/Specialty Distribution,True
+ANET,Arista Networks,Information Technology,Communications Equipment,1596532.0,True,,False
+ANT,Anthropic,,,2130357.0,False,Software,True
+AON,Aon plc,Financials,Insurance Brokers,315293.0,True,,False
+AOS,A. O. Smith,Industrials,Building Products,91142.0,True,,False
+APA,APA Corporation,Energy,Oil & Gas Exploration & Production,1841666.0,True,,False
+APD,Air Products,Materials,Industrial Gases,2969.0,True,,False
+APH,Amphenol,Information Technology,Electronic Components,820313.0,True,,False
+APO,Apollo Global Management,Financials,Asset Management & Custody Banks,1858681.0,True,,False
+APP,AppLovin,Communication Services,Advertising,1751008.0,True,Software,True
+APTV,Aptiv,Consumer Discretionary,Automotive Parts & Equipment,1521332.0,True,,False
+ARES,Ares Management,Financials,Asset Management & Custody Banks,1176948.0,True,,False
+ARM,Arm Holdings,,,1973239.0,False,Semiconductors,True
+ASML,ASML Holding,,,937966.0,False,Industrial Machinery,True
+ATO,Atmos Energy,Utilities,Gas Utilities,731802.0,True,,False
+AVGO,Broadcom,Information Technology,Semiconductors,1730168.0,True,Semiconductors,True
+AVY,Avery Dennison,Materials,Paper & Plastic Packaging Products & Materials,8818.0,True,,False
+AWK,American Water Works,Utilities,Water Utilities,1410636.0,True,,False
+AXON,Axon Enterprise,Industrials,Aerospace & Defense,1069183.0,True,Ordnance & Accessories,True
+AXP,American Express,Financials,Consumer Finance,4962.0,True,,False
+AZO,AutoZone,Consumer Discretionary,Automotive Retail,866787.0,True,,False
+BA,Boeing,Industrials,Aerospace & Defense,12927.0,True,,False
+BAC,Bank of America,Financials,Diversified Banks,70858.0,True,,False
+BALL,Ball Corporation,Materials,"Metal, Glass & Plastic Containers",9389.0,True,,False
+BAX,Baxter International,Health Care,Health Care Equipment,10456.0,True,,False
+BBY,Best Buy,Consumer Discretionary,Computer & Electronics Retail,764478.0,True,,False
+BDX,Becton Dickinson,Health Care,Health Care Equipment,10795.0,True,,False
+BE,Bloom Energy,Industrials,Electrical Components & Equipment,1664703.0,True,,False
+BEN,Franklin Resources,Financials,Asset Management & Custody Banks,38777.0,True,,False
+BF.B,Brown–Forman,Consumer Staples,Distillers & Vintners,14693.0,True,,False
+BG,Bunge Global,Consumer Staples,Agricultural Products & Services,1996862.0,True,,False
+BIIB,Biogen,Health Care,Biotechnology,875045.0,True,,False
+BKNG,Booking Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1075531.0,True,Transportation Services,True
+BKR,Baker Hughes,Energy,Oil & Gas Equipment & Services,1701605.0,True,Oil Equipment & Services,True
+BLK,BlackRock,Financials,Asset Management & Custody Banks,2012383.0,True,,False
+BMY,Bristol Myers Squibb,Health Care,Pharmaceuticals,14272.0,True,,False
+BNY,BNY Mellon,Financials,Asset Management & Custody Banks,1390777.0,True,,False
+BR,Broadridge Financial Solutions,Industrials,Data Processing & Outsourced Services,1383312.0,True,,False
+BRK.B,Berkshire Hathaway,Financials,Multi-Sector Holdings,1067983.0,True,,False
+BRO,Brown & Brown,Financials,Insurance Brokers,79282.0,True,,False
+BSX,Boston Scientific,Health Care,Health Care Equipment,885725.0,True,,False
+BX,Blackstone Inc.,Financials,Asset Management & Custody Banks,1393818.0,True,,False
+BXP,"BXP, Inc.",Real Estate,Office REITs,1037540.0,True,,False
+C,Citigroup,Financials,Diversified Banks,831001.0,True,,False
+CAH,Cardinal Health,Health Care,Health Care Distributors,721371.0,True,,False
+CARR,Carrier Global,Industrials,Building Products,1783180.0,True,,False
+CASY,Casey's,Consumer Staples,Food Retail,726958.0,True,,False
+CAT,Caterpillar Inc.,Industrials,Construction Machinery & Heavy Transportation Equipment,18230.0,True,,False
+CB,Chubb Limited,Financials,Property & Casualty Insurance,896159.0,True,,False
+CBOE,Cboe Global Markets,Financials,Financial Exchanges & Data,1374310.0,True,,False
+CBRE,CBRE Group,Real Estate,Real Estate Services,1138118.0,True,,False
+CCEP,Coca-Cola Europacific Partners,,,1650107.0,False,Soft Drinks,True
+CCI,Crown Castle,Real Estate,Telecom Tower REITs,1051470.0,True,,False
+CCL,Carnival Corporation,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",815097.0,True,,False
+CDNS,Cadence Design Systems,Information Technology,Application Software,813672.0,True,Software,True
+CDW,CDW Corporation,Information Technology,Technology Distributors,1402057.0,True,,False
+CEG,Constellation Energy,Utilities,Electric Utilities,1868275.0,True,Electric Utilities,True
+CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals,1324404.0,True,,False
+CFG,Citizens Financial Group,Financials,Regional Banks,759944.0,True,,False
+CHD,Church & Dwight,Consumer Staples,Household Products,313927.0,True,,False
+CHRW,C.H. Robinson,Industrials,Air Freight & Logistics,1043277.0,True,,False
+CHTR,Charter Communications,Communication Services,Cable & Satellite,1091667.0,True,,False
+CI,Cigna,Health Care,Health Care Services,1739940.0,True,,False
+CIEN,Ciena,Information Technology,Communications Equipment,936395.0,True,,False
+CINF,Cincinnati Financial,Financials,Property & Casualty Insurance,20286.0,True,,False
+CL,Colgate-Palmolive,Consumer Staples,Household Products,21665.0,True,,False
+CLX,Clorox,Consumer Staples,Household Products,21076.0,True,,False
+CMCSA,Comcast,Communication Services,Cable & Satellite,1166691.0,True,Cable & Other Pay Television Services,True
+CME,CME Group,Financials,Financial Exchanges & Data,1156375.0,True,,False
+CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants,1058090.0,True,,False
+CMI,Cummins,Industrials,Construction Machinery & Heavy Transportation Equipment,26172.0,True,,False
+CMS,CMS Energy,Utilities,Multi-Utilities,811156.0,True,,False
+CNC,Centene Corporation,Health Care,Managed Health Care,1071739.0,True,,False
+CNP,CenterPoint Energy,Utilities,Multi-Utilities,1130310.0,True,,False
+COF,Capital One,Financials,Consumer Finance,927628.0,True,,False
+COHR,Coherent Corp.,Information Technology,Electronic Components,820318.0,True,,False
+COIN,Coinbase,Financials,Financial Exchanges & Data,1679788.0,True,,False
+COO,Cooper Companies (The),Health Care,Health Care Supplies,711404.0,True,,False
+COP,ConocoPhillips,Energy,Oil & Gas Exploration & Production,1163165.0,True,,False
+COR,Cencora,Health Care,Health Care Distributors,1140859.0,True,,False
+COST,Costco,Consumer Staples,Consumer Staples Merchandise Retail,909832.0,True,Department/Specialty Retail Stores,True
+CPAY,Corpay,Financials,Transaction & Payment Processing Services,1175454.0,True,,False
+CPRT,Copart,Industrials,Diversified Support Services,900075.0,True,Retail,True
+CPT,Camden Property Trust,Real Estate,Multi-Family Residential REITs,906345.0,True,,False
+CRH,CRH plc,Materials,Construction Materials,849395.0,True,,False
+CRL,Charles River Laboratories,Health Care,Life Sciences Tools & Services,1100682.0,True,,False
+CRM,Salesforce,Information Technology,Application Software,1108524.0,True,,False
+CRWD,CrowdStrike,Information Technology,Systems Software,1535527.0,True,Software,True
+CSCO,Cisco,Information Technology,Communications Equipment,858877.0,True,Computer Communications Equipment,True
+CSGP,CoStar Group,Real Estate,Real Estate Services,1057352.0,True,,False
+CSX,CSX Corporation,Industrials,Rail Transportation,277948.0,True,Railroads,True
+CTAS,Cintas,Industrials,Diversified Support Services,723254.0,True,Garments & Clothing,True
+CTSH,Cognizant,Information Technology,IT Consulting & Other Services,1058290.0,True,,False
+CVNA,Carvana,Consumer Discretionary,Automotive Retail,1690820.0,True,,False
+CVS,CVS Health,Health Care,Health Care Services,64803.0,True,,False
+CVX,Chevron Corporation,Energy,Integrated Oil & Gas,93410.0,True,,False
+D,Dominion Energy,Utilities,Multi-Utilities,715957.0,True,,False
+DAL,Delta Air Lines,Industrials,Passenger Airlines,27904.0,True,,False
+DASH,DoorDash,Consumer Discretionary,Specialized Consumer Services,1792789.0,True,Software,True
+DD,DuPont,Industrials,Industrial Conglomerates,1666700.0,True,,False
+DDOG,Datadog,Information Technology,Application Software,1561550.0,True,Software,True
+DE,Deere & Company,Industrials,Agricultural & Farm Machinery,315189.0,True,,False
+DECK,Deckers Brands,Consumer Discretionary,Footwear,910521.0,True,,False
+DELL,Dell Technologies,Information Technology,"Technology Hardware, Storage & Peripherals",1571996.0,True,,False
+DG,Dollar General,Consumer Staples,Consumer Staples Merchandise Retail,29534.0,True,,False
+DGX,Quest Diagnostics,Health Care,Health Care Services,1022079.0,True,,False
+DHI,D. R. Horton,Consumer Discretionary,Homebuilding,882184.0,True,,False
+DHR,Danaher Corporation,Health Care,Life Sciences Tools & Services,313616.0,True,,False
+DIS,Walt Disney Company (The),Communication Services,Movies & Entertainment,1744489.0,True,,False
+DLR,Digital Realty,Real Estate,Data Center REITs,1297996.0,True,,False
+DLTR,Dollar Tree,Consumer Staples,Consumer Staples Merchandise Retail,935703.0,True,,False
+DOC,Healthpeak Properties,Real Estate,Health Care REITs,765880.0,True,,False
+DOV,Dover Corporation,Industrials,Industrial Machinery & Supplies & Components,29905.0,True,,False
+DOW,Dow Inc.,Materials,Commodity Chemicals,1751788.0,True,,False
+DPZ,Domino's,Consumer Discretionary,Restaurants,1286681.0,True,,False
+DRI,Darden Restaurants,Consumer Discretionary,Restaurants,940944.0,True,,False
+DTE,DTE Energy,Utilities,Multi-Utilities,936340.0,True,,False
+DUK,Duke Energy,Utilities,Electric Utilities,1326160.0,True,,False
+DVA,DaVita,Health Care,Health Care Services,927066.0,True,,False
+DVN,Devon Energy,Energy,Oil & Gas Exploration & Production,1090012.0,True,,False
+DXCM,Dexcom,Health Care,Health Care Equipment,1093557.0,True,,False
+EBAY,eBay Inc.,Consumer Discretionary,Broadline Retail,1065088.0,True,,False
+ECHO,EchoStar,Communication Services,Wireless Telecommunication Services,1415404.0,True,,False
+ECL,Ecolab,Materials,Specialty Chemicals,31462.0,True,,False
+ED,Consolidated Edison,Utilities,Multi-Utilities,1047862.0,True,,False
+EFX,Equifax,Industrials,Research & Consulting Services,33185.0,True,,False
+EG,Everest Group,Financials,Reinsurance,1095073.0,True,,False
+EIX,Edison International,Utilities,Electric Utilities,827052.0,True,,False
+EL,Estée Lauder Companies (The),Consumer Staples,Personal Care Products,1001250.0,True,,False
+ELV,Elevance Health,Health Care,Managed Health Care,1156039.0,True,,False
+EME,Emcor,Industrials,Construction & Engineering,105634.0,True,,False
+EMR,Emerson Electric,Industrials,Electrical Components & Equipment,32604.0,True,,False
+EOG,EOG Resources,Energy,Oil & Gas Exploration & Production,821189.0,True,,False
+EQIX,Equinix,Real Estate,Data Center REITs,1101239.0,True,,False
+EQT,EQT Corporation,Energy,Oil & Gas Exploration & Production,33213.0,True,,False
+ERIE,Erie Indemnity,Financials,Insurance Brokers,922621.0,True,,False
+ES,Eversource Energy,Utilities,Electric Utilities,72741.0,True,,False
+ESS,Essex Property Trust,Real Estate,Multi-Family Residential REITs,920522.0,True,,False
+ETN,Eaton Corporation,Industrials,Electrical Components & Equipment,1551182.0,True,,False
+ETR,Entergy,Utilities,Electric Utilities,65984.0,True,,False
+EVRG,Evergy,Utilities,Electric Utilities,1711269.0,True,,False
+EW,Edwards Lifesciences,Health Care,Health Care Equipment,1099800.0,True,,False
+EXC,Exelon,Utilities,Electric Utilities,1109357.0,True,Power Generation,True
+EXE,Expand Energy,Energy,Oil & Gas Exploration & Production,895126.0,True,,False
+EXPD,Expeditors International,Industrials,Air Freight & Logistics,746515.0,True,,False
+EXPE,Expedia Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1324424.0,True,,False
+EXR,Extra Space Storage,Real Estate,Self-Storage REITs,1289490.0,True,,False
+F,Ford Motor Company,Consumer Discretionary,Automobile Manufacturers,37996.0,True,,False
+FANG,Diamondback Energy,Energy,Oil & Gas Exploration & Production,1539838.0,True,Oil & Gas Production,True
+FAST,Fastenal,Industrials,Trading Companies & Distributors,815556.0,True,Construction & Materials,True
+FCX,Freeport-McMoRan,Materials,Copper,831259.0,True,,False
+FDS,FactSet,Financials,Financial Exchanges & Data,1013237.0,True,,False
+FDX,FedEx,Industrials,Air Freight & Logistics,1048911.0,True,,False
+FDXF,FedEx Freight,Industrials,Cargo Ground Transportation,2082247.0,True,,False
+FE,FirstEnergy,Utilities,Electric Utilities,1031296.0,True,,False
+FER,Ferrovial,,,1468522.0,False,"Military, Government, Technical",True
+FERG,Ferguson Enterprises,Industrials,Trading Companies & Distributors,2011641.0,True,,False
+FFIV,"F5, Inc.",Information Technology,Communications Equipment,1048695.0,True,,False
+FICO,Fair Isaac,Information Technology,Application Software,814547.0,True,,False
+FIS,Fidelity National Information Services,Financials,Transaction & Payment Processing Services,1136893.0,True,,False
+FISV,Fiserv,Financials,Transaction & Payment Processing Services,798354.0,True,,False
+FITB,Fifth Third Bancorp,Financials,Regional Banks,35527.0,True,,False
+FIX,Comfort Systems USA,Industrials,Construction & Engineering,1035983.0,True,,False
+FLEX,Flex Ltd.,Information Technology,Electronic Manufacturing Services,866374.0,True,,False
+FOX,Fox Corporation (Class B),Communication Services,Broadcasting,1754301.0,True,,False
+FOXA,Fox Corporation (Class A),Communication Services,Broadcasting,1754301.0,True,,False
+FRT,Federal Realty Investment Trust,Real Estate,Retail REITs,34903.0,True,,False
+FSLR,First Solar,Information Technology,Semiconductors,1274494.0,True,,False
+FTNT,Fortinet,Information Technology,Systems Software,1262039.0,True,Computer Peripheral Equipment,True
+FTV,Fortive,Industrials,Industrial Machinery & Supplies & Components,1659166.0,True,,False
+GD,General Dynamics,Industrials,Aerospace & Defense,40533.0,True,,False
+GDDY,GoDaddy,Information Technology,Internet Services & Infrastructure,1609711.0,True,,False
+GE,GE Aerospace,Industrials,Aerospace & Defense,40545.0,True,,False
+GEHC,GE HealthCare,Health Care,Health Care Equipment,1932393.0,True,Medical Electronics,True
+GEN,Gen Digital,Information Technology,Systems Software,849399.0,True,,False
+GEV,GE Vernova,Industrials,Heavy Electrical Equipment,1996810.0,True,,False
+GILD,Gilead Sciences,Health Care,Biotechnology,882095.0,True,Biotechnology,True
+GIS,General Mills,Consumer Staples,Packaged Foods & Meats,40704.0,True,,False
+GL,Globe Life,Financials,Life & Health Insurance,320335.0,True,,False
+GLW,Corning Inc.,Information Technology,Electronic Components,24741.0,True,,False
+GM,General Motors,Consumer Discretionary,Automobile Manufacturers,1467858.0,True,Automobiles,True
+GNRC,Generac,Industrials,Heavy Electrical Equipment,1474735.0,True,,False
+GOOG,Alphabet Inc. (Class C),Communication Services,Interactive Media & Services,1652044.0,True,Software,True
+GOOGL,Alphabet Inc. (Class A),Communication Services,Interactive Media & Services,1652044.0,True,Software,True
+GPC,Genuine Parts Company,Consumer Discretionary,Distributors,40987.0,True,,False
+GPN,Global Payments,Financials,Transaction & Payment Processing Services,1123360.0,True,,False
+GRMN,Garmin,Consumer Discretionary,Consumer Electronics,1121788.0,True,,False
+GS,Goldman Sachs,Financials,Investment Banking & Brokerage,886982.0,True,,False
+GWW,W. W. Grainger,Industrials,Industrial Machinery & Supplies & Components,277135.0,True,,False
+HAL,Halliburton,Energy,Oil & Gas Equipment & Services,45012.0,True,,False
+HAS,Hasbro,Consumer Discretionary,Leisure Products,46080.0,True,,False
+HBAN,Huntington Bancshares,Financials,Regional Banks,49196.0,True,,False
+HCA,HCA Healthcare,Health Care,Health Care Facilities,860730.0,True,,False
+HD,Home Depot (The),Consumer Discretionary,Home Improvement Retail,354950.0,True,,False
+HIG,Hartford (The),Financials,Property & Casualty Insurance,874766.0,True,,False
+HII,Huntington Ingalls Industries,Industrials,Aerospace & Defense,1501585.0,True,,False
+HLT,Hilton Worldwide,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1585689.0,True,Hotels and Motels,True
+HON,Honeywell Technologies,Industrials,Industrial Conglomerates,773840.0,True,Diversified Industrials,True
+HONA,Honeywell Aerospace,Industrials,Aerospace & Defense,2089271.0,True,Aerospace,True
+HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage,1783879.0,True,,False
+HPE,Hewlett Packard Enterprise,Information Technology,"Technology Hardware, Storage & Peripherals",1645590.0,True,,False
+HPQ,HP Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",47217.0,True,,False
+HRL,Hormel Foods,Consumer Staples,Packaged Foods & Meats,48465.0,True,,False
+HSIC,Henry Schein,Health Care,Health Care Distributors,1000228.0,True,,False
+HST,Host Hotels & Resorts,Real Estate,Hotel & Resort REITs,1070750.0,True,,False
+HSY,Hershey Company (The),Consumer Staples,Packaged Foods & Meats,47111.0,True,,False
+HUBB,Hubbell Incorporated,Industrials,Industrial Machinery & Supplies & Components,48898.0,True,,False
+HUM,Humana,Health Care,Managed Health Care,49071.0,True,,False
+HWM,Howmet Aerospace,Industrials,Aerospace & Defense,4281.0,True,,False
+IBKR,Interactive Brokers,Financials,Investment Banking & Brokerage,1381197.0,True,,False
+IBM,IBM,Information Technology,IT Consulting & Other Services,51143.0,True,,False
+ICE,Intercontinental Exchange,Financials,Financial Exchanges & Data,1571949.0,True,,False
+IDXX,Idexx Laboratories,Health Care,Health Care Equipment,874716.0,True,Biotechnology,True
+IEX,IDEX Corporation,Industrials,Industrial Machinery & Supplies & Components,832101.0,True,,False
+IFF,International Flavors & Fragrances,Materials,Specialty Chemicals,51253.0,True,,False
+ILMN,"Illumina, Inc.",Health Care,Life Sciences Tools & Services,1110803.0,True,,False
+INCY,Incyte,Health Care,Biotechnology,879169.0,True,,False
+INTC,Intel,Information Technology,Semiconductors,50863.0,True,Semiconductors,True
+INTU,Intuit,Information Technology,Application Software,896878.0,True,Computer Software,True
+INVH,Invitation Homes,Real Estate,Single-Family Residential REITs,1687229.0,True,,False
+IP,International Paper,Materials,Paper & Plastic Packaging Products & Materials,51434.0,True,,False
+IQV,IQVIA,Health Care,Life Sciences Tools & Services,1478242.0,True,,False
+IR,Ingersoll Rand,Industrials,Industrial Machinery & Supplies & Components,1699150.0,True,,False
+IRM,Iron Mountain,Real Estate,Other Specialized REITs,1020569.0,True,,False
+ISRG,Intuitive Surgical,Health Care,Health Care Equipment,1035267.0,True,Industrial Specialties,True
+IT,Gartner,Information Technology,IT Consulting & Other Services,749251.0,True,,False
+ITW,Illinois Tool Works,Industrials,Industrial Machinery & Supplies & Components,49826.0,True,,False
+IVZ,Invesco,Financials,Asset Management & Custody Banks,914208.0,True,,False
+J,Jacobs Solutions,Industrials,Construction & Engineering,52988.0,True,,False
+JBHT,J.B. Hunt,Industrials,Cargo Ground Transportation,728535.0,True,,False
+JBL,Jabil,Information Technology,Electronic Manufacturing Services,898293.0,True,,False
+JCI,Johnson Controls,Industrials,Building Products,833444.0,True,,False
+JKHY,Jack Henry & Associates,Financials,Transaction & Payment Processing Services,779152.0,True,,False
+JNJ,Johnson & Johnson,Health Care,Pharmaceuticals,200406.0,True,,False
+JPM,JPMorgan Chase,Financials,Diversified Banks,19617.0,True,,False
+KDP,Keurig Dr Pepper,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,1418135.0,True,Soft Drinks,True
+KEY,KeyCorp,Financials,Regional Banks,91576.0,True,,False
+KEYS,Keysight Technologies,Information Technology,Electronic Equipment & Instruments,1601046.0,True,,False
+KHC,Kraft Heinz,Consumer Staples,Packaged Foods & Meats,1637459.0,True,,False
+KIM,Kimco Realty,Real Estate,Retail REITs,879101.0,True,,False
+KKR,KKR & Co.,Financials,Asset Management & Custody Banks,1404912.0,True,,False
+KLAC,KLA Corporation,Information Technology,Semiconductor Materials & Equipment,319201.0,True,Electronic Components,True
+KMB,Kimberly-Clark,Consumer Staples,Household Products,55785.0,True,Personal Products,True
+KMI,Kinder Morgan,Energy,Oil & Gas Storage & Transportation,1506307.0,True,,False
+KO,Coca-Cola Company (The),Consumer Staples,Soft Drinks & Non-alcoholic Beverages,21344.0,True,,False
+KR,Kroger,Consumer Staples,Food Retail,56873.0,True,,False
+L,Loews Corporation,Financials,Multi-line Insurance,60086.0,True,,False
+LDOS,Leidos,Industrials,Diversified Support Services,1336920.0,True,,False
+LEN,Lennar,Consumer Discretionary,Homebuilding,920760.0,True,,False
+LH,Labcorp,Health Care,Health Care Services,920148.0,True,,False
+LHX,L3Harris,Industrials,Aerospace & Defense,202058.0,True,,False
+LII,Lennox International,Industrials,Building Products,1069202.0,True,,False
+LIN,Linde plc,Materials,Industrial Gases,1707925.0,True,Major Chemicals,True
+LITE,Lumentum,Information Technology,Communications Equipment,1633978.0,True,Communication Equipment,True
+LLY,Lilly (Eli),Health Care,Pharmaceuticals,59478.0,True,,False
+LMT,Lockheed Martin,Industrials,Aerospace & Defense,936468.0,True,,False
+LNG,Cheniere Energy,Energy,Oil & Gas Storage & Transportation,3570.0,True,,False
+LNT,Alliant Energy,Utilities,Electric Utilities,352541.0,True,,False
+LOW,Lowe's,Consumer Discretionary,Home Improvement Retail,60667.0,True,,False
+LRCX,Lam Research,Information Technology,Semiconductor Materials & Equipment,707549.0,True,Industrial Machinery,True
+LULU,Lululemon Athletica,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1397187.0,True,,False
+LUV,Southwest Airlines,Industrials,Passenger Airlines,92380.0,True,,False
+LVS,Las Vegas Sands,Consumer Discretionary,Casinos & Gaming,1300514.0,True,,False
+LYB,LyondellBasell,Materials,Specialty Chemicals,1489393.0,True,,False
+LYV,Live Nation Entertainment,Communication Services,Movies & Entertainment,1335258.0,True,,False
+MA,Mastercard,Financials,Transaction & Payment Processing Services,1141391.0,True,,False
+MAA,Mid-America Apartment Communities,Real Estate,Multi-Family Residential REITs,912595.0,True,,False
+MAR,Marriott International,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1048286.0,True,Hotels and Motels,True
+MAS,Masco,Industrials,Building Products,62996.0,True,,False
+MCD,McDonald's,Consumer Discretionary,Restaurants,63908.0,True,,False
+MCHP,Microchip Technology,Information Technology,Semiconductors,827054.0,True,,False
+MCK,McKesson,Health Care,Health Care Distributors,927653.0,True,,False
+MCO,Moody's Corporation,Financials,Financial Exchanges & Data,1059556.0,True,,False
+MDLN,Medline Inc.,,,2046386.0,False,Medical Equipment,True
+MDLZ,Mondelez International,Consumer Staples,Packaged Foods & Meats,1103982.0,True,Packaged Foods,True
+MDT,Medtronic,Health Care,Health Care Equipment,1613103.0,True,,False
+MELI,Mercado Libre,,,1099590.0,False,Catalog/Specialty Distribution,True
+MET,MetLife,Financials,Life & Health Insurance,1099219.0,True,,False
+META,Meta Platforms,Communication Services,Interactive Media & Services,1326801.0,True,Software,True
+MGM,MGM Resorts,Consumer Discretionary,Casinos & Gaming,789570.0,True,,False
+MKC,McCormick & Company,Consumer Staples,Packaged Foods & Meats,63754.0,True,,False
+MLM,Martin Marietta Materials,Materials,Construction Materials,916076.0,True,,False
+MMM,3M,Industrials,Industrial Conglomerates,66740.0,True,,False
+MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,865752.0,True,Soft Drinks,True
+MO,Altria,Consumer Staples,Tobacco,764180.0,True,,False
+MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing,1510295.0,True,,False
+MPWR,Monolithic Power Systems,Information Technology,Semiconductors,1280452.0,True,Semiconductors,True
+MRK,Merck & Co.,Health Care,Pharmaceuticals,310158.0,True,,False
+MRNA,Moderna,Health Care,Biotechnology,1682852.0,True,Biotechnology,True
+MRSH,Marsh McLennan,Financials,Insurance Brokers,62709.0,True,,False
+MRVL,Marvell Technology,Information Technology,Semiconductors,1835632.0,True,Semiconductors,True
+MS,Morgan Stanley,Financials,Investment Banking & Brokerage,895421.0,True,,False
+MSCI,MSCI,Financials,Financial Exchanges & Data,1408198.0,True,,False
+MSFT,Microsoft,Information Technology,Systems Software,789019.0,True,Software,True
+MSI,Motorola Solutions,Information Technology,Communications Equipment,68505.0,True,,False
+MSTR,MicroStrategy,,,1050446.0,False,Software,True
+MTB,M&T Bank,Financials,Regional Banks,36270.0,True,,False
+MTD,Mettler Toledo,Health Care,Life Sciences Tools & Services,1037646.0,True,,False
+MU,Micron Technology,Information Technology,Semiconductors,723125.0,True,Semiconductors,True
+NBIS,Nebius Group,,,1513845.0,False,Computer Services,True
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1513761.0,True,,False
+NDAQ,"Nasdaq, Inc.",Financials,Financial Exchanges & Data,1120193.0,True,,False
+NDSN,Nordson Corporation,Industrials,Industrial Machinery & Supplies & Components,72331.0,True,,False
+NEE,NextEra Energy,Utilities,Multi-Utilities,753308.0,True,,False
+NEM,Newmont,Materials,Gold,1164727.0,True,,False
+NFLX,Netflix,Communication Services,Movies & Entertainment,1065280.0,True,Consumer Electronics,True
+NI,NiSource,Utilities,Multi-Utilities,1111711.0,True,,False
+NKE,"Nike, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",320187.0,True,,False
+NOC,Northrop Grumman,Industrials,Aerospace & Defense,1133421.0,True,,False
+NOW,ServiceNow,Information Technology,Systems Software,1373715.0,True,,False
+NRG,NRG Energy,Utilities,Independent Power Producers & Energy Traders,1013871.0,True,,False
+NSC,Norfolk Southern,Industrials,Rail Transportation,702165.0,True,,False
+NTAP,NetApp,Information Technology,"Technology Hardware, Storage & Peripherals",1002047.0,True,,False
+NTRS,Northern Trust,Financials,Asset Management & Custody Banks,73124.0,True,,False
+NUE,Nucor,Materials,Steel,73309.0,True,,False
+NVDA,Nvidia,Information Technology,Semiconductors,1045810.0,True,Semiconductors,True
+NVR,"NVR, Inc.",Consumer Discretionary,Homebuilding,906163.0,True,,False
+NWS,News Corp (Class B),Communication Services,Publishing,1564708.0,True,,False
+NWSA,News Corp (Class A),Communication Services,Publishing,1564708.0,True,,False
+NXPI,NXP Semiconductors,Information Technology,Semiconductors,1413447.0,True,Semiconductors,True
+O,Realty Income,Real Estate,Retail REITs,726728.0,True,,False
+ODFL,Old Dominion,Industrials,Cargo Ground Transportation,878927.0,True,,False
+OKE,Oneok,Energy,Oil & Gas Storage & Transportation,1039684.0,True,,False
+OKTA,"Okta, Inc.",Information Technology,Application Software,1660134.0,True,,False
+OMC,Omnicom Group,Communication Services,Advertising,29989.0,True,,False
+ON,ON Semiconductor,Information Technology,Semiconductors,1097864.0,True,,False
+ORCL,Oracle Corporation,Information Technology,Application Software,1341439.0,True,,False
+ORLY,O'Reilly Automotive,Consumer Discretionary,Automotive Retail,898173.0,True,Specialty Retailers,True
+OTIS,Otis Worldwide,Industrials,Industrial Machinery & Supplies & Components,1781335.0,True,,False
+OXY,Occidental Petroleum,Energy,Oil & Gas Exploration & Production,797468.0,True,,False
+P,Everpure,Information Technology,"Technology Hardware, Storage & Peripherals",1474432.0,True,,False
+PANW,Palo Alto Networks,Information Technology,Systems Software,1327567.0,True,Computer Peripheral Equipment,True
+PAYX,Paychex,Industrials,Human Resource & Employment Services,723531.0,True,Diversified Commercial Services,True
+PCAR,Paccar,Industrials,Construction Machinery & Heavy Transportation Equipment,75362.0,True,Motor Vehicles,True
+PCG,PG&E Corporation,Utilities,Multi-Utilities,1004980.0,True,,False
+PDD,PDD Holdings,,,1737806.0,False,EDP Services,True
+PEG,Public Service Enterprise Group,Utilities,Electric Utilities,788784.0,True,,False
+PEP,PepsiCo,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,77476.0,True,Soft Drinks,True
+PFE,Pfizer,Health Care,Pharmaceuticals,78003.0,True,,False
+PFG,Principal Financial Group,Financials,Life & Health Insurance,1126328.0,True,,False
+PG,Procter & Gamble,Consumer Staples,Personal Care Products,80424.0,True,,False
+PGR,Progressive Corporation,Financials,Property & Casualty Insurance,80661.0,True,,False
+PH,Parker Hannifin,Industrials,Industrial Machinery & Supplies & Components,76334.0,True,,False
+PHM,PulteGroup,Consumer Discretionary,Homebuilding,822416.0,True,,False
+PKG,Packaging Corporation of America,Materials,Paper & Plastic Packaging Products & Materials,75677.0,True,,False
+PLD,Prologis,Real Estate,Industrial REITs,1045609.0,True,,False
+PLTR,Palantir Technologies,Information Technology,Application Software,1321655.0,True,Software,True
+PM,Philip Morris International,Consumer Staples,Tobacco,1413329.0,True,,False
+PNC,PNC Financial Services,Financials,Diversified Banks,713676.0,True,,False
+PNR,Pentair,Industrials,Industrial Machinery & Supplies & Components,77360.0,True,,False
+PNW,Pinnacle West Capital,Utilities,Multi-Utilities,764622.0,True,,False
+PODD,Insulet Corporation,Health Care,Health Care Equipment,1145197.0,True,,False
+PPG,PPG Industries,Materials,Specialty Chemicals,79879.0,True,,False
+PPL,PPL Corporation,Utilities,Electric Utilities,922224.0,True,,False
+PRU,Prudential Financial,Financials,Life & Health Insurance,1137774.0,True,,False
+PSA,Public Storage,Real Estate,Self-Storage REITs,1393311.0,True,,False
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,1534701.0,True,,False
+PTC,PTC Inc.,Information Technology,Application Software,857005.0,True,,False
+PWR,Quanta Services,Industrials,Construction & Engineering,1050915.0,True,,False
+PYPL,PayPal,Financials,Transaction & Payment Processing Services,1633917.0,True,Diversified Commercial Services,True
+Q,Qnity Electronics,Information Technology,Semiconductor Materials & Equipment,2058873.0,True,,False
+QCOM,Qualcomm,Information Technology,Semiconductors,804328.0,True,Semiconductors,True
+RCL,Royal Caribbean Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",884887.0,True,,False
+RDDT,Reddit,Communication Services,Interactive Media & Services,1713445.0,True,,False
+REG,Regency Centers,Real Estate,Retail REITs,910606.0,True,,False
+REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology,872589.0,True,Biotechnology,True
+RF,Regions Financial Corporation,Financials,Regional Banks,1281761.0,True,,False
+RJF,Raymond James Financial,Financials,Investment Banking & Brokerage,720005.0,True,,False
+RKLB,Rocket Lab,,,1819994.0,False,Aerospace,True
+RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance,1805284.0,True,,False
+RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1037038.0,True,,False
+RMD,ResMed,Health Care,Health Care Equipment,943819.0,True,,False
+ROIV,Roivant Sciences,Health Care,Biotechnology,1635088.0,True,,False
+ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,1024478.0,True,,False
+ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,84839.0,True,,False
+ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,882835.0,True,Software,True
+ROST,Ross Stores,Consumer Discretionary,Apparel Retail,745732.0,True,Clothing/Shoe/Accessory Stores,True
+RSG,Republic Services,Industrials,Environmental & Facilities Services,1060391.0,True,,False
+RTX,RTX Corporation,Industrials,Aerospace & Defense,101829.0,True,,False
+RVTY,Revvity,Health Care,Health Care Equipment,31791.0,True,,False
+SBAC,SBA Communications,Real Estate,Telecom Tower REITs,1034054.0,True,,False
+SBUX,Starbucks,Consumer Discretionary,Restaurants,829224.0,True,Restaurants,True
+SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage,316709.0,True,,False
+SHOP,Shopify,,,1594805.0,False,Software,True
+SHW,Sherwin-Williams,Materials,Specialty Chemicals,89800.0,True,,False
+SJM,J.M. Smucker Company (The),Consumer Staples,Packaged Foods & Meats,91419.0,True,,False
+SKYD,Skydance,Communication Services,Movies & Entertainment,2041610.0,True,,False
+SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,87347.0,True,,False
+SMCI,Supermicro,Information Technology,"Technology Hardware, Storage & Peripherals",1375365.0,True,,False
+SN,SharkNinja,Consumer Discretionary,Household Appliances,1957132.0,True,,False
+SNA,Snap-on,Industrials,Industrial Machinery & Supplies & Components,91440.0,True,,False
+SNDK,Sandisk,Information Technology,"Technology Hardware, Storage & Peripherals",2023554.0,True,Electronic Components,True
+SNPS,Synopsys,Information Technology,Application Software,883241.0,True,Software,True
+SO,Southern Company,Utilities,Electric Utilities,92122.0,True,,False
+SOLV,Solventum,Health Care,Health Care Technology,1964738.0,True,,False
+SPCX,SpaceX,,,1181412.0,False,Telecommunications Services,True
+SPG,Simon Property Group,Real Estate,Retail REITs,1063761.0,True,,False
+SPGI,S&P Global,Financials,Financial Exchanges & Data,64040.0,True,,False
+SRE,Sempra,Utilities,Multi-Utilities,1032208.0,True,,False
+STE,Steris,Health Care,Health Care Equipment,1757898.0,True,,False
+STLD,Steel Dynamics,Materials,Steel,1022671.0,True,,False
+STT,State Street Corporation,Financials,Asset Management & Custody Banks,93751.0,True,,False
+STX,Seagate Technology,Information Technology,"Technology Hardware, Storage & Peripherals",1137789.0,True,Electronic Components,True
+STZ,Constellation Brands,Consumer Staples,Distillers & Vintners,16918.0,True,,False
+SW,Smurfit Westrock,Materials,Paper & Plastic Packaging Products & Materials,2005951.0,True,,False
+SWK,Stanley Black & Decker,Industrials,Industrial Machinery & Supplies & Components,93556.0,True,,False
+SWKS,Skyworks Solutions,Information Technology,Semiconductors,4127.0,True,,False
+SYF,Synchrony Financial,Financials,Consumer Finance,1601712.0,True,,False
+SYK,Stryker Corporation,Health Care,Health Care Equipment,310764.0,True,,False
+SYY,Sysco,Consumer Staples,Food Distributors,96021.0,True,,False
+T,AT&T,Communication Services,Integrated Telecommunication Services,732717.0,True,,False
+TDG,TransDigm Group,Industrials,Aerospace & Defense,1260221.0,True,,False
+TDY,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments,1094285.0,True,,False
+TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services,1385157.0,True,,False
+TER,Teradyne,Information Technology,Semiconductor Materials & Equipment,97210.0,True,Semiconductors,True
+TFC,Truist Financial,Financials,Diversified Banks,92230.0,True,,False
+TGT,Target Corporation,Consumer Staples,Consumer Staples Merchandise Retail,27419.0,True,,False
+TJX,TJX Companies,Consumer Discretionary,Apparel Retail,109198.0,True,,False
+TKO,TKO Group Holdings,Communication Services,Movies & Entertainment,1973266.0,True,,False
+TMO,Thermo Fisher Scientific,Health Care,Life Sciences Tools & Services,97745.0,True,,False
+TMUS,T-Mobile US,Communication Services,Wireless Telecommunication Services,1283699.0,True,Telecommunications Services,True
+TPL,Texas Pacific Land Corporation,Energy,Oil & Gas Exploration & Production,1811074.0,True,,False
+TPR,"Tapestry, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1116132.0,True,,False
+TRGP,Targa Resources,Energy,Oil & Gas Storage & Transportation,1389170.0,True,,False
+TRI,Thomson Reuters,,,1075124.0,False,Software,True
+TRMB,Trimble Inc.,Information Technology,Application Software,864749.0,True,,False
+TROW,T. Rowe Price,Financials,Asset Management & Custody Banks,1113169.0,True,,False
+TRV,Travelers Companies (The),Financials,Property & Casualty Insurance,86312.0,True,,False
+TSCO,Tractor Supply,Consumer Discretionary,Other Specialty Retail,916365.0,True,,False
+TSLA,"Tesla, Inc.",Consumer Discretionary,Automobile Manufacturers,1318605.0,True,Automobiles,True
+TSN,Tyson Foods,Consumer Staples,Packaged Foods & Meats,100493.0,True,,False
+TT,Trane Technologies,Industrials,Building Products,1466258.0,True,,False
+TTWO,Take-Two Interactive,Communication Services,Interactive Home Entertainment,946581.0,True,Miscellaneous Amusement & Recreation Services,True
+TWLO,Twilio,Information Technology,Systems Software,1447669.0,True,,False
+TXN,Texas Instruments,Information Technology,Semiconductors,97476.0,True,Semiconductors,True
+TXT,Textron,Industrials,Aerospace & Defense,217346.0,True,,False
+TYL,Tyler Technologies,Information Technology,Application Software,860731.0,True,,False
+UAL,United Airlines Holdings,Industrials,Passenger Airlines,100517.0,True,,False
+UBER,Uber,Industrials,Passenger Ground Transportation,1543151.0,True,,False
+UDR,"UDR, Inc.",Real Estate,Multi-Family Residential REITs,74208.0,True,,False
+UHS,Universal Health Services,Health Care,Health Care Facilities,352915.0,True,,False
+ULTA,Ulta Beauty,Consumer Discretionary,Other Specialty Retail,1403568.0,True,,False
+UNH,UnitedHealth Group,Health Care,Managed Health Care,731766.0,True,,False
+UNP,Union Pacific Corporation,Industrials,Rail Transportation,100885.0,True,,False
+UPS,United Parcel Service,Industrials,Air Freight & Logistics,1090727.0,True,,False
+URI,United Rentals,Industrials,Trading Companies & Distributors,1067701.0,True,,False
+USB,U.S. Bancorp,Financials,Diversified Banks,36104.0,True,,False
+V,Visa Inc.,Financials,Transaction & Payment Processing Services,1403161.0,True,,False
+VEEV,Veeva Systems,Health Care,Health Care Technology,1393052.0,True,,False
+VICI,Vici Properties,Real Estate,Hotel & Resort REITs,1705696.0,True,,False
+VLO,Valero Energy,Energy,Oil & Gas Refining & Marketing,1035002.0,True,,False
+VLTO,Veralto,Industrials,Environmental & Facilities Services,1967680.0,True,,False
+VMC,Vulcan Materials Company,Materials,Construction Materials,1396009.0,True,,False
+VMRK,Vivmark Residential,Real Estate,Multi-Family Residential REITs,906107.0,True,,False
+VRSK,Verisk Analytics,Industrials,Research & Consulting Services,1442145.0,True,,False
+VRSN,Verisign,Information Technology,Internet Services & Infrastructure,1014473.0,True,,False
+VRT,Vertiv,Industrials,Electrical Components & Equipment,1674101.0,True,,False
+VRTX,Vertex Pharmaceuticals,Health Care,Biotechnology,875320.0,True,Biotechnology,True
+VST,Vistra Corp.,Utilities,Electric Utilities,1692819.0,True,,False
+VTR,Ventas,Real Estate,Health Care REITs,740260.0,True,,False
+VTRS,Viatris,Health Care,Pharmaceuticals,1792044.0,True,,False
+VYLR,Vylor,Consumer Staples,Agricultural Products & Services,2128626.0,True,,False
+VZ,Verizon,Communication Services,Integrated Telecommunication Services,732712.0,True,,False
+WAB,Wabtec,Industrials,Construction Machinery & Heavy Transportation Equipment,943452.0,True,,False
+WAT,Waters Corporation,Health Care,Life Sciences Tools & Services,1000697.0,True,,False
+WDAY,"Workday, Inc.",Information Technology,Application Software,1327811.0,True,Software,True
+WDC,Western Digital,Information Technology,"Technology Hardware, Storage & Peripherals",106040.0,True,Electronic Components,True
+WEC,WEC Energy Group,Utilities,Electric Utilities,783325.0,True,,False
+WELL,Welltower,Real Estate,Health Care REITs,766704.0,True,,False
+WFC,Wells Fargo,Financials,Diversified Banks,72971.0,True,,False
+WM,Waste Management,Industrials,Environmental & Facilities Services,823768.0,True,,False
+WMB,Williams Companies,Energy,Oil & Gas Storage & Transportation,107263.0,True,,False
+WMT,Walmart,Consumer Staples,Consumer Staples Merchandise Retail,104169.0,True,Department/Specialty Retail Stores,True
+WRB,W. R. Berkley Corporation,Financials,Property & Casualty Insurance,11544.0,True,,False
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,Homefurnishing Retail,719955.0,True,,False
+WST,West Pharmaceutical Services,Health Care,Health Care Supplies,105770.0,True,,False
+WTW,Willis Towers Watson,Financials,Insurance Brokers,1140536.0,True,,False
+WY,Weyerhaeuser,Real Estate,Timber REITs,106535.0,True,,False
+WYNN,Wynn Resorts,Consumer Discretionary,Casinos & Gaming,1174922.0,True,,False
+XEL,Xcel Energy,Utilities,Multi-Utilities,72903.0,True,Conventional Electricity,True
+XOM,ExxonMobil,Energy,Integrated Oil & Gas,2115436.0,True,,False
+XYL,Xylem Inc.,Industrials,Industrial Machinery & Supplies & Components,1524472.0,True,,False
+XYZ,"Block, Inc.",Financials,Transaction & Payment Processing Services,1512673.0,True,,False
+YUM,Yum! Brands,Consumer Discretionary,Restaurants,1041061.0,True,,False
+ZBH,Zimmer Biomet,Health Care,Health Care Equipment,1136869.0,True,,False
+ZBRA,Zebra Technologies,Information Technology,Electronic Equipment & Instruments,877212.0,True,,False
+ZTS,Zoetis,Health Care,Pharmaceuticals,1555280.0,True,,False
