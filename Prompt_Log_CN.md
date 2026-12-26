@@ -2211,3 +2211,17 @@ BWET 是 Breakwave 油轮运价 ETF，持有油轮**运费期货**，因此是�
 - §5 冻结草稿未改；其中说得过头的地方在 §7 更正。
 
 **文件**：fed_cycles/report_cn.md、fed_cycles/report_en.md、README.md、index.md、双语日志。先在 `test/fed-tightening-century` 供审阅（当时编号 94），后按用户要求单独放到 `master`；因 94–97 已占用，改编号为 98。未改动既有报告。
+
+---
+
+## Prompt 99：AI 信用违约互换——Oracle 和 neocloud 是下一个 SVB 吗？
+
+**日期**：2026-12-25 · **问题**：“在帮我研究cds尤其是ai的，比如neocloud和oracle，我看他们很像潜在风险。”随后补充：“对应svb”。
+
+**发现与决策**：
+- 12 月 22 日五年期 CDS：CoreWeave 1,140bp，Oracle 357bp。换算概率只是价格隐含值，不是违约预测。
+- 像 SVB：客户集中，部分客户预付款要退（Oracle 约 133 亿美元；CoreWeave 有 19 亿美元相关负债）。不像 SVB：债权人没有无条件取款权，但契约和退款仍可能造成突发压力。
+- CoreWeave 更依赖持续融资；Oracle 离违约更远但体量更大。没有找到已符合条件的“SVB 式”债务持有人，也不能排除。
+- `gpt-6-astra` 首轮**不同意发布**（B01、B04、B05 阻断），15 项意见全部接受。撤回“五年后断档”和“没有挤兑按钮”。修正后同一评审完整复读，确认阻断项全部解决、可以发布；另外 6 处非阻断措辞修正也已落实。
+
+**文件**：ai_credit_svb/report_cn.md、ai_credit_svb/report_en.md、README.md、index.md、双语日志。

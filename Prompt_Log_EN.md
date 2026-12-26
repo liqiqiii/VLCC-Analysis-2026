@@ -2235,3 +2235,17 @@ No tanker-specific negative headline was found today, and freight futures were f
 - The frozen §5 draft is unchanged; §7 corrects its overstatements.
 
 **Files**: fed_cycles/report_en.md, fed_cycles/report_cn.md, README.md, index.md, both prompt logs. First pushed to `test/fed-tightening-century` for review (numbered 94 there), then published on its own to `master` at the user's request; renumbered 98 because 94–97 were taken. Existing reports untouched.
+
+---
+
+## Prompt 99: AI credit default swaps — are Oracle and the neoclouds the next SVB?
+
+**Date**: 2026-12-25 · **Request** (translated): research CDS, especially on AI names such as neoclouds and Oracle, "they look like potential risks to me"; then "map it to SVB".
+
+**Findings and decisions**:
+- Five-year CDS on December 22: CoreWeave 1,140bp, Oracle 357bp. Converted probabilities are implied by prices, not default forecasts.
+- Like SVB: concentrated customers, and some prepayments must be refunded (about $13.3 billion at Oracle; $1.9 billion of related liabilities at CoreWeave). Unlike SVB: creditors have no unconditional right to withdraw, though loan terms and refunds could still cause sudden stress.
+- CoreWeave depends more on continued funding; Oracle is further from default but larger. Found no debt holder that already fits the SVB pattern, and could not rule one out.
+- The first `gpt-6-astra` review **rejected publication** (B01, B04 and B05 blocking); all 15 findings were accepted. Withdrew the "after five years" gap and "no run button" claims. After the fixes the same reviewer reread both reports, confirmed all blockers resolved and publication safe; its 6 non-blocking wording fixes were also made.
+
+**Files**: ai_credit_svb/report_en.md, ai_credit_svb/report_cn.md, README.md, index.md, both prompt logs.

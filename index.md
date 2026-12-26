@@ -10,6 +10,12 @@ title: VLCC Analysis Hub
 
 ## 📊 研究报告 | Research Reports
 
+### AI 信用风险：Oracle 和 CoreWeave 是下一个 SVB 吗？ — AI Credit Risk vs SVB (December 25, 2026)
+
+**[AI 信用风险中文 →](ai_credit_svb/report_cn) | [Session 99 EN →](ai_credit_svb/report_en)**
+
+12 月 22 日五年期 CDS：CoreWeave 1,140bp，Oracle 357bp。**“像 SVB”只对了一半**：客户集中，Oracle 还有约 133 亿美元客户预付款要退；但债权人不能像储户那样无条件随时取钱。真正的“SVB”更可能是持有这些债、自己又会被挤兑的机构，目前没有找到，也不能排除。
+
 ### 美联储百年加息复盘 — Disinflation or Something Breaking? (December 25, 2026)
 
 **[百年复盘中文 →](fed_cycles/report_cn) | [Session 98 EN →](fed_cycles/report_en)**

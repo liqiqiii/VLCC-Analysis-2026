@@ -6,6 +6,11 @@ Multi-model AI-powered deep dive into the VLCC (Very Large Crude Carrier) super 
 
 ## Reports
 
+### AI Credit Risk — Are Oracle and CoreWeave the Next SVB? (December 25, 2026)
+- **[Session 99 EN](ai_credit_svb/report_en.md) | [AI 信用风险对照 SVB CN](ai_credit_svb/report_cn.md)**
+- Five-year CDS on December 22: CoreWeave 1,140bp, Oracle 357bp. These are price-implied stress signals, not default forecasts.
+- Half like SVB: concentrated customers, and Oracle has about $13.3 billion of customer prepayments to refund. Unlike SVB, creditors have no unconditional right to withdraw, though stress could still arrive suddenly.
+
 ### A Century of Fed Tightening — Disinflation or Something Breaking? (December 25, 2026)
 - **[Session 98 EN](fed_cycles/report_en.md) | [美联储百年加息复盘 CN](fed_cycles/report_cn.md)**
 - Reviews selected major phases, 1925–2026, keeping three questions apart: why hiking stopped (usually not established), why the first cut came, and whether inflation fell.
