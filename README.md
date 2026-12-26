@@ -6,6 +6,12 @@ Multi-model AI-powered deep dive into the VLCC (Very Large Crude Carrier) super 
 
 ## Reports
 
+### A Century of Fed Tightening — Disinflation or Something Breaking? (December 25, 2026)
+- **[Session 94 EN](fed_cycles/report_en.md) | [美联储百年加息复盘 CN](fed_cycles/report_cn.md)**
+- Reviews selected major phases, 1925–2026, keeping three questions apart: why hiking stopped (usually not established), why the first cut came, and whether inflation fell.
+- Financial stress was among the reasons for easing in 1998 and 2007, but three hikes totaling 75bp followed SVB, and the first cut came about 18 months later. In 1974 and 1980 policy eased with inflation still high.
+- For AI investors: strong productivity does not guarantee low rates. The history cannot say whether to invest in AI, or how much.
+
 ### Lennar FY26 Q4 — What would it take to earn $4 again? (December 16, 2026)
 - **[Session 93 EN](57_Lennar_FY26_Q4_EN.md) | [莱纳财报复盘 CN](58_Lennar_FY26_Q4_CN.md)** · [Model and data](lennar_q4_2026/)
 - Orders per ending community fell 23%. At 70k deliveries and the modeled cost base, $4 EPS needs a 6.59-point spread between home gross margin and SG&A.

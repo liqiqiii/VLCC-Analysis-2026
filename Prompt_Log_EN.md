@@ -2167,3 +2167,21 @@ No tanker-specific negative headline was found today, and freight futures were f
 - Watch. Conditional 12/24m bear 47/50, base 67/81, bull 92/118. ~94% of the base price increase comes from re-rating. Adversarial review corrected the 12.2% sensitivity to 39m net vs 52m pretax.
 
 **Files**: 57_Lennar_FY26_Q4_EN.md, 58_Lennar_FY26_Q4_CN.md, lennar_q4_2026/, README.md, index.md, both prompt logs.
+
+---
+
+## Prompt 94: A century of Fed tightening — disinflation or something breaking?
+
+**Date**: 2026-12-25 · **Request**: The user feels some AI anxiety and thinks that if AI is the future, at least some money should be in it. They also suspect that hiking cycles usually end because something explodes (SVB in 2023 as the milestone), not because inflation is controlled. They asked for a review of the past hundred years, sorting real inflation control from forced cuts, as a new section in this repo.
+
+**Follow-up instruction**: "rewrite with opus 5.6 and use gp6.3 astra to review." After the Opus 5.6 (`claude-opus-5.6`) rewrite, the first `gpt-6.3-astra` review **rejected publication** (A01–A08 were blockers). After the author addressed A01–A16, the same reviewer reread both complete corrected reports and **confirmed all blockers resolved or withdrawn: safe to publish as an educational historical review with disclosed limitations, not personal investment advice**. Both non-blocking precision follow-ups are also implemented: the 1981 announcement dates and market-rate rebound, and the NBER peak convention for 1973-11. Report §6–§7 summarize the review and actions. The earlier `gpt-6-astra` review of an older draft does not count as a review of this one.
+
+**Findings and decisions**:
+- Separated three questions: why hiking stopped, why the first cut came, and what inflation did. Most stops are marked "reason not established"; withdrew "the economy weakening first is more common".
+- Financial stress was among the reasons for easing in 1929, 1953, 1987, 1998 and 2007. Something broke without immediate easing in 1931, 1933, 1984 and 2023. Three hikes totaling 75bp followed SVB (525bp over the cycle); the first cut came about 18 months later.
+- Fixed timelines and tools for 1920, 1926, 1932–33, 1937, 1981, 1984 and 2007; the 1984 easing is now attributed to weak money growth, slower expansion and a rising dollar.
+- Added CPI-U checkpoints, not seasonally adjusted, such as 10.76% → 4.59% within the 1981–82 recession. They describe and do not attribute. No crisis odds or century-long panel.
+- Reduced the "two tests" framework to two useful angles. Withdrew personal AI allocation advice, leaving questions on price, concentration, income overlap, liquidity and funding.
+- The frozen §5 draft is unchanged; §7 corrects its overstatements.
+
+**Files**: fed_cycles/report_en.md, fed_cycles/report_cn.md, README.md, index.md, both prompt logs. Publication branch: `test/fed-tightening-century`; existing reports untouched.

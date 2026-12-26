@@ -10,6 +10,14 @@ title: VLCC Analysis Hub
 
 ## 📊 研究报告 | Research Reports
 
+### 美联储百年加息复盘 — Disinflation or Something Breaking? (December 25, 2026)
+
+**[百年复盘中文 →](fed_cycles/report_cn) | [Session 94 EN →](fed_cycles/report_en)**
+
+“加息总要等什么东西爆了才结束”只对了一部分。为什么停止加息、为什么首次降息、通胀后来降没降，是三个问题；多数周期的停手原因并没有确证。1998 和 2007 年，金融压力写进了降息理由；1974 和 1980 年，通胀还很高就转松。
+
+**SVB 没有终结加息：之后又加三次、合计 75bp，约 18 个月后才首次降息。** 对 AI 投资：生产率强不保证利率低；加息史回答不了该不该投、投多少。2026 年这轮尚未结束。
+
 ### Lennar FY26 Q4 — What would it take to earn $4 again? (December 16, 2026)
 
 **[Session 93 EN →](57_Lennar_FY26_Q4_EN) | [莱纳财报复盘 →](58_Lennar_FY26_Q4_CN)**
