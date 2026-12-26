@@ -6,6 +6,12 @@ Multi-model AI-powered deep dive into the VLCC (Very Large Crude Carrier) super 
 
 ## Reports
 
+### A Century of Fed Tightening — Disinflation or Something Breaking? (December 25, 2026)
+- **[Session 98 EN](fed_cycles/report_en.md) | [美联储百年加息复盘 CN](fed_cycles/report_cn.md)**
+- Reviews selected major phases, 1925–2026, keeping three questions apart: why hiking stopped (usually not established), why the first cut came, and whether inflation fell.
+- Financial stress was among the reasons for easing in 1998 and 2007, but three hikes totaling 75bp followed SVB, and the first cut came about 18 months later. In 1974 and 1980 policy eased with inflation still high.
+- For AI investors: strong productivity does not guarantee low rates. The history cannot say whether to invest in AI, or how much.
+
 ### Low-P/E Screen — S&P 500 + Nasdaq-100 vs Own History and Peers (December 23, 2026)
 - **[Low-P/E screen EN](low_pe_screen/report_en.md) | [低市盈率筛选 CN](low_pe_screen/report_cn.md)**: code and data in [`low_pe_screen/`](low_pe_screen/)
 - Robust core of 7 (ADBE, INTU, ADSK, FICO, PYPL, ZTS, BMY); rate-sensitive names have fewer deep discounts; Lennar is cheap only on P/B, partly because of a lower ROE
